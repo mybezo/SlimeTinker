@@ -59,6 +59,8 @@ public final class Experience {
 
             level++;
             modSlots++;
+            // Carry the excess experience over to the next level instead of discarding it
+            newExp = (int) Math.max(0, currentExp + amount - expRequired);
             expRequired = (expRequired * EXP_GROWTH);
             promoteMaterial(itemStack, level, player);
             player.sendMessage(ThemeUtils.SUCCESS + "Your Tinker's tool or weapon leveled up! You gained 1 new modifier slot");
