@@ -17,15 +17,15 @@ public final class LangUtils {
     public static String getToolName(String type){
         switch (type.toUpperCase()) {
             case Ids.PICKAXE:
-                return "镐";
+                return "Pickaxe";
             case Ids.SHOVEL:
-                return "铲";
+                return "Shovel";
             case Ids.AXE:
-                return "斧";
+                return "Axe";
             case Ids.SWORD:
-                return "剑";
+                return "Sword";
             case Ids.HOE:
-                return "锄";
+                return "Hoe";
             default:
                 return ThemeUtils.toTitleCase(type);
         }
@@ -34,15 +34,15 @@ public final class LangUtils {
     public static String getToolHead(String type){
         switch (type.toUpperCase()) {
             case Ids.PICKAXE:
-                return "镐头";
+                return "Pickaxe Head";
             case Ids.SHOVEL:
-                return "铲头";
+                return "Shovel Head";
             case Ids.AXE:
-                return "斧刃";
+                return "Axe Blade";
             case Ids.SWORD:
-                return "剑刃";
+                return "Sword Blade";
             case Ids.HOE:
-                return "锄头";
+                return "Hoe Head";
             default:
                 return ThemeUtils.toTitleCase(type);
         }
@@ -51,13 +51,13 @@ public final class LangUtils {
     public static String getArmorPart(String part) {
         switch (part.toUpperCase()) {
             case Ids.HELMET:
-                return "头盔";
+                return "Helmet";
             case Ids.CHESTPLATE:
-                return "胸甲";
+                return "Chestplate";
             case Ids.LEGGINGS:
-                return "护腿";
+                return "Leggings";
             case Ids.BOOTS:
-                return "靴子";
+                return "Boots";
             default:
                 return ThemeUtils.toTitleCase(part);
         }

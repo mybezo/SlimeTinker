@@ -1,60 +1,60 @@
 ![](https://cdn.jsdelivr.net/gh/Sefiraat/SlimeTinker/images/logo/logo_large.png)
 
-SlimeTinker 是一个 Slimefun4 的附属插件，致力于在非模组服务器中还原知名模组 [匠魂](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) 的体验。
+SlimeTinker is a Slimefun4 addon that brings the experience of the well-known mod [Tinkers' Construct](https://www.curseforge.com/minecraft/mc-mods/tinkers-construct) to non-modded servers.
 
-SlimeTinker 的非官方中文 Wiki 包含了所有特性的列表: [点击前往](https://slimefun-addons-wiki.guizhanss.cn/slime-tinker/)
+An unofficial Wiki listing every feature is available here: [Click here](https://slimefun-addons-wiki.guizhanss.cn/slime-tinker/)
 
-## 下载
+## Download
 
-[下载 SlimeTinker](https://resources.guizhanss.com/plugin/SlimeTinker)
+[Download SlimeTinker](https://resources.guizhanss.com/plugin/SlimeTinker)
 
-## 功能包括:
+## Features
 
-* 可以熔化所有原版以及 Slimefun 中的金属与合金。
-* 可以将金属冶炼成粒、锭和块。
-* 可以将金属铸造成工具头(例如镐头、剑刃等)、盔甲板与盔甲接合物。
-* 使用任意工具头、绑定结与手柄部件的组合，制造独特的工具。
-* 使用任意盔甲板、护身软甲与盔甲接合物部件的组合，制造独特的防具。
-* 每个部件都有不同的特性，包括自动熔炼、漂浮、隐身、3x3开采等。
-* 工具与防具会在你使用时升级。升级可以增加新的模组栏位并提升品质。工具品质依次为: 石 > 金 > 铁 > 钻石 > 下界合金; 防具品质依次为: 皮革 > 锁链 > 铁 > 钻石 > 下界合金。
-* 模组栏位可用于向工具与防具添加模组,包括额外掉落(支持与抢夺/时运叠加)、急迫、增加伤害等。
-* 工具与防具不会损坏，但你需要在它们损坏后使用同一类型的金属修复，否则你将无法继续使用工具。护甲则会自动卸到物品栏中。
-* 可以随时更换部件，工具/防具等级会保留。
-* 所有适用的效果和模组都能与原版附魔一起使用。
-* 支持启用/禁用特性。
+* Melt down every vanilla and Slimefun metal and alloy.
+* Smelt metals into nuggets, ingots and blocks.
+* Cast metals into tool heads (pickaxe heads, sword blades, etc.), armor plates and armor links.
+* Build unique tools from any combination of tool head, binding and rod parts.
+* Build unique armor from any combination of armor plate, gambeson and armor links parts.
+* Every part has different traits, including auto-smelting, floating, invisibility, 3x3 mining and more.
+* Tools and armor level up as you use them. Leveling up adds new modifier slots and improves quality. Tool quality: Stone > Gold > Iron > Diamond > Netherite. Armor quality: Leather > Chainmail > Iron > Diamond > Netherite.
+* Modifier slots let you add modifiers to tools and armor, such as extra drops (stacks with Fortune/Looting), Haste, extra damage and more.
+* Tools and armor never get destroyed, but once they break you must repair them with a repair kit of the same type before you can use them again. Broken armor is automatically moved to your inventory.
+* Parts can be swapped at any time, and the tool/armor level is kept.
+* Every applicable effect and modifier works together with vanilla enchantments.
+* Features can be enabled or disabled.
 
-查看由 Boomer_1 制作的插件介绍视频: [Youtube](https://youtu.be/gAUoxj-h26s)
+Check out the plugin showcase video by Boomer_1: [YouTube](https://youtu.be/gAUoxj-h26s)
 
-## 配置
+## Configuration
 
-SlimeTinker 现已支持禁用特性。所有的特性默认启用。  
-要禁用特性，打开 `/plugins/SlimeTinker/traits.yml`,  
-将指定材料的部件设置为 `false` 即可。
+SlimeTinker supports disabling traits. All traits are enabled by default.  
+To disable a trait, open `/plugins/SlimeTinker/traits.yml`  
+and set the part of the given material to `false`.
 
-部件对应：
+Part types:
 
-- `HEAD`: 工具头
-- `BINDING`: 绑定结
-- `ROD`: 手柄
-- `PLATE`: 盔甲板
-- `GAMBESON`: 护身软甲
-- `LINKS`: 盔甲接合物
+- `HEAD`: Tool head
+- `BINDING`: Binding
+- `ROD`: Rod
+- `PLATE`: Armor plate
+- `GAMBESON`: Gambeson
+- `LINKS`: Armor links
 
-## 计划中的新功能:
+## Planned features
 
-* 增加对更多附属插件中的金属的支持
-* 增加更高级的冶炼炉，以支持自动化
+* Support for metals from more addons
+* More advanced smelteries to support automation
 
-## 建议
+## Suggestions
 
-SlimeTinker 有**大量**的特性与效果，我没有足够的想法来充实。所以我欢迎任何人在 Slimefun Addon Community 的 Discord 服务器中反馈 (记得在 slime-tinker 频道里)。 如果你有任何想法，请点击 [邀请链接](https://discord.gg/SqD3gg5SAU) 加入服务器。
+SlimeTinker has a **huge** number of traits and effects, and I don't have enough ideas to fill them all. Feedback from anyone is welcome in the Slimefun Addon Community Discord server (please use the slime-tinker channel). If you have any ideas, join the server with this [invite link](https://discord.gg/SqD3gg5SAU).
 
-## 感谢
+## Thanks
 
-感谢 [Riley](https://github.com/Mooy1) 提供的 InfinityLib, 它加快了开发进度。另外要感谢 [Martin](https://github.com/martinbrom) 帮我们提出许多点子与开发方向。感谢 [Boomer](https://www.youtube.com/channel/UC2ZmER18YBRYube-62-JVpA) 测试并提供反馈。
+Thanks to [Riley](https://github.com/Mooy1) for InfinityLib, which sped up development. Thanks to [Martin](https://github.com/martinbrom) for contributing many ideas and directions. Thanks to [Boomer](https://www.youtube.com/channel/UC2ZmER18YBRYube-62-JVpA) for testing and feedback.
 
-感谢 **mct.tantrum.org** 的服主提供的测试环境。
+Thanks to the owners of **mct.tantrum.org** for providing a test environment.
 
-## 感谢
+## Credits
 
-详见上游文档。
+See the upstream documentation.

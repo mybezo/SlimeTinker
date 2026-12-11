@@ -30,11 +30,11 @@ public final class Workstations {
         "TINKERS_SMELTERY_CORE",
         Material.CHISELED_POLISHED_BLACKSTONE,
         ThemeItemType.MACHINE,
-        "匠魂冶炼炉",
-        "把金属熔化为液体",
-        "然后可以冶炼合金",
-        "或根据模具浇铸出各种物品",
-        "需要岩浆作为燃料"
+        "Tinker's Smeltery",
+        "Melts metals into liquids",
+        "which can then be alloyed",
+        "or cast into items using casts",
+        "Requires lava as fuel"
     );
 
     // Workbench
@@ -42,10 +42,10 @@ public final class Workstations {
         "TINKERS_WORKBENCH",
         Material.FLETCHING_TABLE,
         ThemeItemType.MACHINE,
-        "匠魂合成站",
-        "用来合成各种物品",
-        "包括匠魂工具的部件与建筑材料",
-        "也可以当成增强型工作台使用"
+        "Tinker's Crafting Station",
+        "Used to craft various items",
+        "including Tinker's tool parts and building materials",
+        "Can also be used as an Enhanced Crafting Table"
     );
 
     // Tool Table
@@ -53,8 +53,8 @@ public final class Workstations {
         "TINKERS_TABLE",
         Material.SMITHING_TABLE,
         ThemeItemType.MACHINE,
-        "匠魂工具组装台",
-        "将部件组装为工具"
+        "Tinker's Tool Station",
+        "Assembles parts into tools"
     );
 
     // Armour Table
@@ -62,8 +62,8 @@ public final class Workstations {
         "TINKERS_ARMOUR_TABLE",
         Material.SMITHING_TABLE,
         ThemeItemType.MACHINE,
-        "匠魂防具组装台",
-        "将部件组装为防具"
+        "Tinker's Armor Station",
+        "Assembles parts into armor"
     );
 
     // Repair
@@ -71,8 +71,8 @@ public final class Workstations {
         "TINKERS_REPAIR_BENCH",
         Material.CARTOGRAPHY_TABLE,
         ThemeItemType.MACHINE,
-        "匠魂修复台",
-        "修复匠魂装备"
+        "Tinker's Repair Bench",
+        "Repairs Tinker's gear"
     );
 
     // Swapping
@@ -80,8 +80,8 @@ public final class Workstations {
         "TINKERS_SWAPPING_STATION",
         Material.LOOM,
         ThemeItemType.MACHINE,
-        "匠魂部件更换台",
-        "使用新的部件替换已有部件"
+        "Tinker's Swapping Station",
+        "Replaces existing parts with new ones"
     );
 
     // Modification
@@ -89,8 +89,8 @@ public final class Workstations {
         "TINKERS_MOD_STATION",
         Material.GRINDSTONE,
         ThemeItemType.MACHINE,
-        "匠魂模组工作站",
-        "将模组安装到匠魂装备上"
+        "Tinker's Modification Station",
+        "Installs modifiers on Tinker's gear"
     );
 
     private static final ItemStack[] RECIPE_TINKERS_SMELTERY_MULTI = new ItemStack[]{

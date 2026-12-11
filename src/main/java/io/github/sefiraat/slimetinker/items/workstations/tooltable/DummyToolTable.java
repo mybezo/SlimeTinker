@@ -13,9 +13,9 @@ public final class DummyToolTable {
         "DUMMY_TINKERS_TABLE",
         Material.SMITHING_TABLE,
         ThemeItemType.MACHINE,
-        "匠魂工具组装台",
-        "在匠魂工具组装台",
-        "放入相应部件组装获得"
+        "Tinker's Tool Station",
+        "Assemble the matching parts in the Tinker's Tool Station",
+        "Tinker's Armor Station to get this item"
     );
     public static final RecipeType TYPE = new RecipeType(Keys.WS_DUMMY_TOOL_TABLE, STACK);
 

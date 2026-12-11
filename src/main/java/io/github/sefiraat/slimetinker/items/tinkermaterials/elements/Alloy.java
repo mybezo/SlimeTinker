@@ -34,8 +34,8 @@ public class Alloy {
                 parent.getId() + "_ALLOY",
                 parent.getLiquidTexture(),
                 ThemeItemType.MOLTEN_METAL,
-                "熔融" + titName,
-                ThemeUtils.PASSIVE + "熔融" + titName
+                "Molten " + titName,
+                ThemeUtils.PASSIVE + "Molten " + titName
             );
         SlimefunItemStack[] alloyRecipe = parent.getAlloyRecipe();
         Preconditions.checkNotNull(alloyRecipe, "Alloy recipe is null. SefiDumb™");

@@ -61,7 +61,7 @@ public final class Experience {
             modSlots++;
             expRequired = (expRequired * EXP_GROWTH);
             promoteMaterial(itemStack, level, player);
-            player.sendMessage(ThemeUtils.SUCCESS + "你的匠魂工具或武器升级了! 已获得1个新的模组栏位");
+            player.sendMessage(ThemeUtils.SUCCESS + "Your Tinker's tool or weapon leveled up! You gained 1 new modifier slot");
 
             silverChecks(itemStack, im, player);
 
@@ -99,7 +99,7 @@ public final class Experience {
         if (Guide.getGrowthMap().get(type).containsKey(level)) {
             itemStack.setType(Guide.getGrowthMap().get(type).get(level));
             ItemUtils.repairItem(itemStack);
-            player.sendMessage(ThemeUtils.SUCCESS + "你的工具或武器已升级!");
+            player.sendMessage(ThemeUtils.SUCCESS + "Your tool or weapon leveled up!");
         }
 
     }
@@ -122,7 +122,7 @@ public final class Experience {
             for (int i = 0; i < amount; i++) {
                 ItemUtils.incrementRandomEnchant(itemStack, im);
             }
-            player.sendMessage(ThemeUtils.SUCCESS + "获得了 [" + amount + "] 个随机附魔! 希望一切顺利 :>");
+            player.sendMessage(ThemeUtils.SUCCESS + "Gained [" + amount + "] random enchantments! Hope it goes well :>");
         }
     }
 }

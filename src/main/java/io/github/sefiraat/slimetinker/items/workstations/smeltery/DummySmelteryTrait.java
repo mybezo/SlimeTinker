@@ -13,9 +13,9 @@ public final class DummySmelteryTrait {
         "DUMMY_TINKERS_SMELTERY_PROP",
         Material.CHISELED_POLISHED_BLACKSTONE,
         ThemeItemType.MACHINE,
-        "匠魂冶炼炉",
-        "当相应部件使用该金属制成时",
-        "该部件会获得此特性"
+        "Tinker's Smeltery",
+        "When a part is made from this metal,",
+        "the part gains this trait"
     );
     public static final RecipeType TYPE = new RecipeType(Keys.WS_DUMMY_SMELTERY_A, STACK);
 

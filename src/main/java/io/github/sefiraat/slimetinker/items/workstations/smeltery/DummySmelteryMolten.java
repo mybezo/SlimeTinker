@@ -13,10 +13,10 @@ public final class DummySmelteryMolten {
         "DUMMY_TINKERS_SMELTERY_MOLTEN",
         Material.CHISELED_POLISHED_BLACKSTONE,
         ThemeItemType.MACHINE,
-        "匠魂冶炼炉",
-        "熔融金属是将对应的金属物品",
-        "放入冶炼炉中熔化得到的产物",
-        "需要有岩浆才能熔化金属"
+        "Tinker's Smeltery",
+        "Molten metal is produced by melting the matching metal items",
+        "in the Smeltery",
+        "Lava is required to melt metals"
     );
     public static final RecipeType TYPE = new RecipeType(Keys.WS_DUMMY_SMELTERY_M, STACK);
 

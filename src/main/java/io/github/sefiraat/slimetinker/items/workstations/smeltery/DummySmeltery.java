@@ -13,10 +13,10 @@ public final class DummySmeltery {
         "DUMMY_TINKERS_SMELTERY",
         Material.CHISELED_POLISHED_BLACKSTONE,
         ThemeItemType.MACHINE,
-        "匠魂冶炼炉",
-        "这个物品是在匠魂冶炼炉中",
-        "使用特定的模具",
-        "浇铸相应的熔融金属/液体获得"
+        "Tinker's Smeltery",
+        "This item is made in the Tinker's Smeltery",
+        "using a specific cast",
+        "and the matching molten metal/liquid"
     );
     public static final RecipeType TYPE = new RecipeType(Keys.WS_DUMMY_SMELTERY, STACK);
 

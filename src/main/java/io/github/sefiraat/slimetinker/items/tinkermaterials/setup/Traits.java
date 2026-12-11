@@ -23,48 +23,48 @@ public final class Traits {
     public static final MaterialTrait CORE_IRON_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("稳定")
+        .setTraitName("Stable")
         .setLore(
-            "没有特性!"
+            "No traits!"
         );
 
     public static final MaterialTrait CORE_IRON_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("锋利 1")
+        .setTraitName("Sharp 1")
         .setLore(
-            "获得力量效果 (可叠加)"
+            "Grants Strength (stackable)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodIron);
 
     public static final MaterialTrait CORE_IRON_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("坚固")
+        .setTraitName("Sturdy")
         .setLore(
-            "有33%的几率免疫爆炸伤害"
+            "33% chance to ignore explosion damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateIron);
 
     public static final MaterialTrait CORE_IRON_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("腐蚀")
+        .setTraitName("Corrosive")
         .setLore(
-            "-10% 输出伤害",
-            "+10% 玩家经验获取"
+            "-10% damage dealt",
+            "+10% player experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksIron);
 
     public static final MaterialTrait CORE_GOLD_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("金色面纱")
+        .setTraitName("Golden Veil")
         .setLore(
-            "获得隐身效果",
+            "Grants Invisibility",
             "",
-            "应用在武器上时: ",
-            "-100% 输出伤害"
+            "When applied to a weapon: ",
+            "-100% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headGold)
         .addConsumer(TraitEventType.TICK, TickEvents::headGold);
@@ -72,39 +72,39 @@ public final class Traits {
     public static final MaterialTrait CORE_GOLD_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("闪闪发光")
+        .setTraitName("Shiny")
         .setLore(
-            "获得发光效果"
+            "Grants Glowing"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodGold);
 
     public static final MaterialTrait CORE_GOLD_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("繁荣")
+        .setTraitName("Prosperity")
         .setLore(
-            "在受到伤害时",
-            "有1%几率掉落1个金粒"
+            "When taking damage,",
+            "1% chance to drop 1 gold nugget"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateGold);
 
     public static final MaterialTrait CORE_GOLD_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("来个交易")
+        .setTraitName("Let's Make a Deal")
         .setLore(
-            "猪灵会被你吸引",
-            "(周围5格内的猪灵不会攻击你)"
+            "Piglins are attracted to you",
+            "(Piglins within 5 blocks will not attack you)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksGold);
 
     public static final MaterialTrait CORE_COPPER_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("这是个脑力活")
+        .setTraitName("Brain Work")
         .setLore(
-            "+100% 工具经验获取",
-            "-50% 输出伤害"
+            "+100% tool experience gain",
+            "-50% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headCopper)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headCopper);
@@ -113,18 +113,18 @@ public final class Traits {
         // Consumer not required - effect handled directly within Experience.java
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("经验传导")
+        .setTraitName("Experience Conduit")
         .setLore(
-            "所有工具经验转化为玩家经验"
+            "All tool experience is converted to player experience"
         );
 
     public static final MaterialTrait CORE_COPPER_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("新手")
+        .setTraitName("Novice")
         .setLore(
-            "+20% 防具经验获取",
-            "+25% 承受伤害"
+            "+20% armor experience gain",
+            "+25% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateCopper)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateCopper);
@@ -132,47 +132,47 @@ public final class Traits {
     public static final MaterialTrait CORE_COPPER_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("暗淡")
+        .setTraitName("Dull")
         .setLore(
-            "-20% 输出伤害",
-            "+20% 防具经验获取"
+            "-20% damage dealt",
+            "+20% armor experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksCopper);
 
     public static final MaterialTrait CORE_LEAD_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("剧毒")
+        .setTraitName("Venomous")
         .setLore(
-            "命中时有25%的几率附加中毒效果"
+            "25% chance to poison on hit"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headLead);
 
     public static final MaterialTrait CORE_LEAD_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("蚂蟥")
+        .setTraitName("Leech")
         .setLore(
-            "获得额外血量,但会消耗能量",
-            "(获得饥饿,生命提升III效果)"
+            "Grants extra health, but drains energy",
+            "(Grants Hunger and Health Boost III)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodLead);
 
     public static final MaterialTrait CORE_LEAD_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("生病了")
+        .setTraitName("Sickly")
         .setLore(
-            "铅制防具并不是个好主意"
+            "Lead armor is not a good idea"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateLead);
 
     public static final MaterialTrait CORE_LEAD_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("生病了")
+        .setTraitName("Sickly")
         .setLore(
-            "铅制防具并不是个好主意"
+            "Lead armor is not a good idea"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksLead);
 
@@ -180,31 +180,31 @@ public final class Traits {
         // Consumer not required - effect handled directly within Experience.java
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("附魔")
+        .setTraitName("Enchanting")
         .setLore(
-            "-50% 工具经验获取",
+            "-50% tool experience gain",
             "",
-            "工具升级时获得随机附魔",
-            "附魔可能并不适用于该工具"
+            "Gain a random enchantment when the tool levels up",
+            "The enchantment may not be applicable to the tool"
         );
 
     public static final MaterialTrait CORE_SILVER_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("轻触")
+        .setTraitName("Light Touch")
         .setLore(
-            "你感觉轻松多了",
-            "(获得缓降III效果)"
+            "You feel much lighter",
+            "(Grants Slow Falling III)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSilver);
 
     public static final MaterialTrait CORE_SILVER_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("导电")
+        .setTraitName("Conductive")
         .setLore(
-            "免疫闪电伤害",
-            "被闪电击中时在周围召唤闪电"
+            "Immune to lightning damage",
+            "Summons lightning around you when struck by lightning"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSilver);
 
@@ -212,28 +212,28 @@ public final class Traits {
         // Consumer not required - effect handled directly within Experience.java
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("附魔")
+        .setTraitName("Enchanting")
         .setLore(
-            "防具升级时获得随机附魔",
-            "附魔可能并不适用于该防具"
+            "Gain a random enchantment when the armor levels up",
+            "The enchantment may not be applicable to the armor"
         );
 
     public static final MaterialTrait CORE_ALUMINUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("再生资源")
+        .setTraitName("Renewable")
         .setLore(
-            "使用时有25%的几率恢复耐久"
+            "25% chance to restore durability on use"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headAluminum);
 
     public static final MaterialTrait CORE_ALUMINUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("柔韧")
+        .setTraitName("Flexible")
         .setLore(
-            "+100% 耐久消耗",
-            "+50% 工具经验获取"
+            "+100% durability use",
+            "+50% tool experience gain"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::rodAluminum)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodAluminum)
@@ -242,10 +242,10 @@ public final class Traits {
     public static final MaterialTrait CORE_ALUMINUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("快跑")
+        .setTraitName("Run")
         .setLore(
-            "+50% 承受伤害",
-            "获得速度效果"
+            "+50% damage taken",
+            "Grants Speed"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateAluminum)
         .addConsumer(TraitEventType.TICK, TickEvents::plateAluminum);
@@ -254,18 +254,18 @@ public final class Traits {
         // Special case - in RepairBench.java. Will have to stay there
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("快速修复")
+        .setTraitName("Quick Repair")
         .setLore(
-            "只需要1个修复工具即可完全修复"
+            "Only 1 repair kit is needed for a full repair"
         );
 
     public static final MaterialTrait CORE_TIN_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("幸运")
+        .setTraitName("Lucky")
         .setLore(
-            "-50% 输出伤害",
-            "获得幸运效果"
+            "-50% damage dealt",
+            "Grants Luck"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headTin)
         .addConsumer(TraitEventType.TICK, TickEvents::headTin);
@@ -273,96 +273,96 @@ public final class Traits {
     public static final MaterialTrait CORE_TIN_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("罐头")
+        .setTraitName("Canned")
         .setLore(
-            "你不再饥饿",
-            "(获得饱和效果)"
+            "You are no longer hungry",
+            "(Grants Saturation)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodTin);
 
     public static final MaterialTrait CORE_TIN_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("抗毒")
+        .setTraitName("Antidote")
         .setLore(
-            "免疫中毒效果"
+            "Immune to Poison"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateTin);
 
     public static final MaterialTrait CORE_TIN_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("承伤")
+        .setTraitName("Tank")
         .setLore(
-            "当受到伤害时,获得伤害吸收效果"
+            "Grants Absorption when taking damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksTin);
 
     public static final MaterialTrait CORE_ZINC_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("海豚的恩惠")
+        .setTraitName("Dolphin's Grace")
         .setLore(
-            "激活海豚的力量!",
-            "(获得海豚的恩惠效果)"
+            "Unleash the power of the dolphin!",
+            "(Grants Dolphin's Grace)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headZinc);
 
     public static final MaterialTrait CORE_ZINC_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("飘浮")
+        .setTraitName("Float")
         .setLore(
-            "未蹲下时让你变得比空气还轻",
-            "(获得飘浮II效果)"
+            "Makes you lighter than air while not sneaking",
+            "(Grants Levitation II)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodZinc);
 
     public static final MaterialTrait CORE_ZINC_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("偷袭")
+        .setTraitName("Backstab")
         .setLore(
-            "当目标看向别处时,",
-            "+100% 对其造成的伤害"
+            "When the target is looking away,",
+            "+100% damage dealt to it"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateZinc);
 
     public static final MaterialTrait CORE_ZINC_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("针灸")
+        .setTraitName("Acupuncture")
         .setLore(
-            "免疫来自仙人掌的伤害"
+            "Immune to cactus damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksZinc);
 
     public static final MaterialTrait CORE_MAGNESIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("燃烧")
+        .setTraitName("Burning")
         .setLore(
-            "有(工具等级 x 5)%的几率",
-            "让敌人着火"
+            "(Tool level x 5)% chance to",
+            "set enemies on fire"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headMagnesium);
 
     public static final MaterialTrait CORE_MAGNESIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("磁铁")
+        .setTraitName("Magnet")
         .setLore(
-            "随机捡起附近5格范围内的物品"
+            "Randomly picks up items within 5 blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodMagnesium);
 
     public static final MaterialTrait CORE_MAGNESIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("快溜")
+        .setTraitName("Slip Away")
         .setLore(
-            "-25% 输出伤害",
-            "获得速度效果"
+            "-25% damage dealt",
+            "Grants Speed"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateMagnesium)
         .addConsumer(TraitEventType.TICK, TickEvents::plateMagnesium);
@@ -370,102 +370,102 @@ public final class Traits {
     public static final MaterialTrait CORE_MAGNESIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("镁地™夜视")
+        .setTraitName("Magnesi™ Night Vision")
         .setLore(
-            "获得夜视效果"
+            "Grants Night Vision"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksMagnesium);
 
     public static final MaterialTrait CORE_STEEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("不锈钢")
+        .setTraitName("Stainless Steel")
         .setLore(
-            "可以抵挡鲜血",
-            "(仅视觉效果)"
+            "Can withstand blood",
+            "(visual effect only)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSteel);
 
     public static final MaterialTrait CORE_STEEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("轻量")
+        .setTraitName("Lightweight")
         .setLore(
-            "+50% 工具经验获取",
-            "获得速度效果"
+            "+50% tool experience gain",
+            "Grants Speed"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSteel);
 
     public static final MaterialTrait CORE_STEEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("坚硬")
+        .setTraitName("Hardened")
         .setLore(
-            "-25% 受到的爆炸伤害"
+            "-25% explosion damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSteel);
 
     public static final MaterialTrait CORE_STEEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("强壮")
+        .setTraitName("Strong")
         .setLore(
-            "获得生命提升效果"
+            "Grants Health Boost"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksSteel);
 
     public static final MaterialTrait CORE_DAMASCUS_STEEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("吸血鬼")
+        .setTraitName("Vampire")
         .setLore(
-            "造成伤害时有33%的几率恢复1点血量",
-            "-50% 伤害 (日间)",
-            "+50% 伤害 (夜间)"
+            "33% chance to restore 1 health when dealing damage",
+            "-50% damage (daytime)",
+            "+50% damage (nighttime)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headDamsteel);
 
     public static final MaterialTrait CORE_DAMASCUS_STEEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("夜行者")
+        .setTraitName("Nightwalker")
         .setLore(
-            "获得夜视效果"
+            "Grants Night Vision"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodDamsteel);
 
     public static final MaterialTrait CORE_DAMASCUS_STEEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("复用")
+        .setTraitName("Reuse")
         .setLore(
-            "获得生命提升效果",
-            "其等级取决于含有复用特性的防具数量",
-            "1件 \u21e8 1级",
-            "2件 \u21e8 3级",
-            "3件 \u21e8 6级",
-            "4件 \u21e8 10级"
+            "Grants Health Boost",
+            "Its level depends on the number of armor pieces with the Reuse trait",
+            "1 piece \u21e8 level 1",
+            "2 pieces \u21e8 level 3",
+            "3 pieces \u21e8 level 6",
+            "4 pieces \u21e8 level 10"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateDamSteel);
 
     public static final MaterialTrait CORE_DAMASCUS_STEEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("荆棘")
+        .setTraitName("Thorns")
         .setLore(
-            "免疫并反弹荆棘伤害"
+            "Immune to thorns damage and reflects it"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksDamSteel);
 
     public static final MaterialTrait CORE_DURALUMIN_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("耐用")
+        .setTraitName("Durable")
         .setLore(
-            "工具损坏时依然可用,但:",
-            "-50% 输出伤害",
-            "获得挖掘疲劳效果",
-            "无法获得工具经验"
+            "The tool still works when broken, but:",
+            "-50% damage dealt",
+            "Grants Mining Fatigue",
+            "Cannot gain tool experience"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headDuralium)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headDuralium)
@@ -475,160 +475,160 @@ public final class Traits {
         // Special case - in RepairBench.java. Will have to stay there
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("完全修复")
+        .setTraitName("Full Repair")
         .setLore(
-            "只需要1格修复工具即可完全修复"
+            "Only 1 repair kit slot is needed for a full repair"
         );
 
     public static final MaterialTrait CORE_DURALUMIN_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("耐用")
+        .setTraitName("Durable")
         .setLore(
-            "防具损坏时依然可用,但:",
-            "+20% 承受伤害"
+            "The armor still works when broken, but:",
+            "+20% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateDuralium);
 
     public static final MaterialTrait CORE_DURALUMIN_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("减震剂")
+        .setTraitName("Shock Absorber")
         .setLore(
-            "有10%的几率免疫伤害",
-            "多个特性不会提高该几率"
+            "10% chance to ignore damage",
+            "Multiple traits do not raise this chance"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksDuralium);
 
     public static final MaterialTrait CORE_BRONZE_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("防火")
+        .setTraitName("Fireproof")
         .setLore(
-            "获得防火效果"
+            "Grants Fire Resistance"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headBronze);
 
     public static final MaterialTrait CORE_BRONZE_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("不对劲")
+        .setTraitName("Something's Off")
         .setLore(
-            "一定是这个工具有问题,一定是..."
+            "There must be something wrong with this tool, there must be..."
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodBronze);
 
     public static final MaterialTrait CORE_BRONZE_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("农民")
+        .setTraitName("Farmer")
         .setLore(
-            "收获农作物时增加1个掉落物",
-            "该效果不会受到时运的影响",
-            "该效果不会叠加,但可被其他特性影响"
+            "+1 drop when harvesting crops",
+            "This effect is not affected by Fortune",
+            "This effect does not stack, but can be affected by other traits"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::plateBronze);
 
     public static final MaterialTrait CORE_BRONZE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("脆弱")
+        .setTraitName("Fragile")
         .setLore(
-            "+100% 耐久消耗"
+            "+100% durability use"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::linksBrass);
 
     public static final MaterialTrait CORE_ALUMINUM_BRONZE_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("锋利 2")
+        .setTraitName("Sharp 2")
         .setLore(
-            "获得力量效果 (可叠加)"
+            "Grants Strength (stackable)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headAlubronze);
 
     public static final MaterialTrait CORE_ALUMINUM_BRONZE_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("脆弱")
+        .setTraitName("Fragile")
         .setLore(
-            "+100% 耐久消耗"
+            "+100% durability use"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::rodAluBronze);
 
     public static final MaterialTrait CORE_ALUMINUM_BRONZE_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("鲜花")
+        .setTraitName("Flowers")
         .setLore(
-            "在行走时有几率让周围的草地上开花"
+            "Chance to make flowers bloom on nearby grass while walking"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateAluBronze);
 
     public static final MaterialTrait CORE_ALUMINUM_BRONZE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("弹射!")
+        .setTraitName("Launch!")
         .setLore(
-            "当血量低于一半时受到伤害",
-            "会弹射起飞!",
-            "(获得飘浮III效果)"
+            "When taking damage below half health,",
+            "you are launched into the air!",
+            "(Grants Levitation III)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksAluBronze);
 
     public static final MaterialTrait CORE_HARDENED_METAL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("击退")
+        .setTraitName("Knockback")
         .setLore(
-            "击退任何命中的生物",
-            "有几率禁锢目标"
+            "Knocks back any creature you hit",
+            "Chance to immobilize the target"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headHard);
 
     public static final MaterialTrait CORE_HARDENED_METAL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("锤子")
+        .setTraitName("Hammer")
         .setLore(
-            "可挖掘 3x3x3 区域"
+            "Mines a 3x3x3 area"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::explosive);
 
     public static final MaterialTrait CORE_HARDENED_METAL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("坚韧")
+        .setTraitName("Tough")
         .setLore(
-            "不消耗耐久"
+            "Does not use durability"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::plateHardened);
 
     public static final MaterialTrait CORE_HARDENED_METAL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("地精")
+        .setTraitName("Gnome")
         .setLore(
-            "在挖矿时有几率找到额外的物品",
-            "该几率可以叠加"
+            "Chance to find extra items while mining",
+            "This chance stacks"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::linksHardened);
 
     public static final MaterialTrait CORE_CORINTHIAN_BRONZE_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("炽热")
+        .setTraitName("Blazing")
         .setLore(
-            "可熔炼掉落物",
+            "Smelts drops",
             "",
-            "这也许是把熔炉镐?"
+            "Is this a furnace pickaxe?"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headCorbronze);
 
     public static final MaterialTrait CORE_CORINTHIAN_BRONZE_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("烫烫烫")
+        .setTraitName("Hot Hot Hot")
         .setLore(
             "&k锟斤拷"
         )
@@ -637,29 +637,29 @@ public final class Traits {
     public static final MaterialTrait CORE_CORINTHIAN_BRONZE_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("高温")
+        .setTraitName("Heat")
         .setLore(
-            "有几率使周围实体着火"
+            "Chance to set nearby entities on fire"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateCorBronze);
 
     public static final MaterialTrait CORE_CORINTHIAN_BRONZE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("温血")
+        .setTraitName("Warm-Blooded")
         .setLore(
-            "在地狱获得速度II效果",
-            "在末地获得缓慢效果"
+            "Grants Speed II in the Nether",
+            "Grants Slowness in the End"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksCorBronze);
 
     public static final MaterialTrait CORE_SOLDER_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("隐身")
+        .setTraitName("Stealth")
         .setLore(
-            "获得隐身效果",
-            "但在使用时会立即损坏"
+            "Grants Invisibility",
+            "but it breaks immediately when used"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headSolder)
         .addConsumer(TraitEventType.TICK, TickEvents::headSolder);
@@ -668,18 +668,18 @@ public final class Traits {
         // Special Case - in EntityKilledListener.java and DropItemListener.java - likely wont move
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("绑定")
+        .setTraitName("Bound")
         .setLore(
-            "工具无法被丢弃",
-            "也不会在死亡时掉落"
+            "The tool cannot be dropped",
+            "and is not dropped on death"
         );
 
     public static final MaterialTrait CORE_SOLDER_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("软着陆")
+        .setTraitName("Soft Landing")
         .setLore(
-            "免疫鞘翅的撞击伤害"
+            "Immune to elytra impact damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSolder);
 
@@ -687,58 +687,58 @@ public final class Traits {
         // Special Case - in EntityKilledListener.java and DropItemListener.java - likely wont move
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("绑定")
+        .setTraitName("Bound")
         .setLore(
-            "防具无法被丢弃",
-            "也不会在死亡时掉落"
+            "The armor cannot be dropped",
+            "and is not dropped on death"
         );
 
     public static final MaterialTrait CORE_BILLON_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("速掘")
+        .setTraitName("Fast Digging")
         .setLore(
-            "获得急迫效果",
-            "(可叠加)"
+            "Grants Haste",
+            "(stackable)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headBillon);
 
     public static final MaterialTrait CORE_BILLON_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("弹簧")
+        .setTraitName("Spring")
         .setLore(
-            "让你跳的更高",
-            "(获得跳跃提升IV效果)"
+            "Makes you jump higher",
+            "(Grants Jump Boost IV)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodBillon);
 
     public static final MaterialTrait CORE_BILLON_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("天使降临")
+        .setTraitName("Angelic")
         .setLore(
-            "你的攻击将治疗目标",
-            "而不是伤害目标"
+            "Your attacks heal the target",
+            "instead of hurting it"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateBillon);
 
     public static final MaterialTrait CORE_BILLON_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("热导体")
+        .setTraitName("Heat Conductor")
         .setLore(
-            "免疫岩浆块的伤害"
+            "Immune to magma block damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksBillon);
 
     public static final MaterialTrait CORE_BRASS_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("倒霉鬼")
+        .setTraitName("Unlucky")
         .setLore(
-            "+50% 输出伤害",
-            "获得厄运III效果"
+            "+50% damage dealt",
+            "Grants Bad Luck III"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headBrass)
         .addConsumer(TraitEventType.TICK, TickEvents::headBrass);
@@ -746,21 +746,21 @@ public final class Traits {
     public static final MaterialTrait CORE_BRASS_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("氧气")
+        .setTraitName("Oxygen")
         .setLore(
-            "获得水下呼吸效果"
+            "Grants Water Breathing"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodBrass);
 
     public static final MaterialTrait CORE_BRASS_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("绑定环")
+        .setTraitName("Binding Ring")
         .setLore(
-            "+200% 耐久消耗",
-            "承受伤害将根据耐久度计算:",
-            "耐久高于一半时减少承受伤害,满耐久度时最多减少25%",
-            "耐久低于一半时增加承受伤害,1耐久度时最多增加25%"
+            "+200% durability use",
+            "Damage taken is based on durability:",
+            "Above half durability, damage taken is reduced by up to 25% at full durability",
+            "Below half durability, damage taken is increased by up to 25% at 1 durability"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateBrass)
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::plateBrass);
@@ -768,32 +768,32 @@ public final class Traits {
     public static final MaterialTrait CORE_BRASS_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("崩!撤!卖!溜!")
+        .setTraitName("Bang! Retreat! Sell! Run!")
         .setLore(
-            "+100% 耐久消耗",
-            "当血量低于一半时受到伤害",
-            "获得速度III效果"
+            "+100% durability use",
+            "When taking damage below half health,",
+            "Grants Speed III"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksBrass);
 
     public static final MaterialTrait CORE_ALUMINUM_BRASS_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("阿布拉")
+        .setTraitName("Abra")
         .setLore(
-            "命中生物时有33%的几率",
-            "使目标随机传送"
+            "33% chance when hitting a creature to",
+            "teleport the target randomly"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headAluBrass);
 
     public static final MaterialTrait CORE_ALUMINUM_BRASS_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("好学")
+        .setTraitName("Studious")
         .setLore(
-            "+50% 工具经验获取",
-            "+50% 玩家经验获取",
-            "-50% 输出伤害"
+            "+50% tool experience gain",
+            "+50% player experience gain",
+            "-50% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodAlubrass)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::rodAluBrass);
@@ -801,124 +801,124 @@ public final class Traits {
     public static final MaterialTrait CORE_ALUMINUM_BRASS_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("巫师")
+        .setTraitName("Wizard")
         .setLore(
-            "-50% 承受的魔法伤害"
+            "-50% magic damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateAluBrass);
 
     public static final MaterialTrait CORE_ALUMINUM_BRASS_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("逃脱")
+        .setTraitName("Escape")
         .setLore(
-            "受到伤害时随机传送到附近",
-            "(CD: 10秒)"
+            "Teleports you randomly nearby when taking damage",
+            "(Cooldown: 10 seconds)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksAluBrass);
 
     public static final MaterialTrait CORE_NICKEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("带电(负极-)")
+        .setTraitName("Charged (Negative -)")
         .setLore(
-            "有20%的几率",
-            "+200% 输出伤害",
-            "并禁锢目标",
-            "(需要与正极同时存在才能生效)"
+            "20% chance to",
+            "+200% damage dealt",
+            "and immobilize the target",
+            "(Requires a positive pole to take effect)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::charged);
 
     public static final MaterialTrait CORE_NICKEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("带电(负极-)")
+        .setTraitName("Charged (Negative -)")
         .setLore(
-            "有20%的几率",
-            "+200% 输出伤害",
-            "并禁锢目标",
-            "(需要与正极同时存在才能生效)"
+            "20% chance to",
+            "+200% damage dealt",
+            "and immobilize the target",
+            "(Requires a positive pole to take effect)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::charged);
 
     public static final MaterialTrait CORE_NICKEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("磁铁(负极-)")
+        .setTraitName("Magnet (Negative -)")
         .setLore(
-            "磁铁的负极",
-            "磁铁可以自动吸收周围的掉落物",
-            "范围 = (磁铁正极数 + 磁铁负极数) - (磁铁正级数与负极数的差异)",
-            "(即磁铁正负极数越多,且正负极数尽量一致,即可增大范围)"
+            "The negative pole of a magnet",
+            "Magnets automatically pick up nearby drops",
+            "Range = (positive poles + negative poles) - (difference between positive and negative poles)",
+            "(The more poles, and the more evenly matched, the larger the range)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateNickel);
 
     public static final MaterialTrait CORE_NICKEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("磁铁(负极-)")
+        .setTraitName("Magnet (Negative -)")
         .setLore(
-            "磁铁的负极",
-            "磁铁可以自动吸收周围的掉落物",
-            "范围 = (磁铁正极数 + 磁铁负极数) - (磁铁正级数与负极数的差异)",
-            "(即磁铁正负极数越多,且正负极数尽量一致,即可增大范围)"
+            "The negative pole of a magnet",
+            "Magnets automatically pick up nearby drops",
+            "Range = (positive poles + negative poles) - (difference between positive and negative poles)",
+            "(The more poles, and the more evenly matched, the larger the range)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksNickel);
 
     public static final MaterialTrait CORE_COBALT_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("带电(正极+)")
+        .setTraitName("Charged (Positive +)")
         .setLore(
-            "有20%的几率",
-            "+200% 输出伤害",
-            "并禁锢目标",
-            "(需要与负极同时存在才能生效)"
+            "20% chance to",
+            "+200% damage dealt",
+            "and immobilize the target",
+            "(Requires a negative pole to take effect)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::charged);
 
     public static final MaterialTrait CORE_COBALT_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("带电(正极+)")
+        .setTraitName("Charged (Positive +)")
         .setLore(
-            "有20%的几率",
-            "+200% 输出伤害",
-            "并禁锢目标",
-            "(需要与负极同时存在才能生效)"
+            "20% chance to",
+            "+200% damage dealt",
+            "and immobilize the target",
+            "(Requires a negative pole to take effect)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::charged);
 
     public static final MaterialTrait CORE_COBALT_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("磁铁(正极+)")
+        .setTraitName("Magnet (Positive +)")
         .setLore(
-            "磁铁的正极",
-            "磁铁可以自动吸收周围的掉落物",
-            "范围 = (磁铁正极数 + 磁铁负极数) - (磁铁正级数与负极数的差异)",
-            "(即磁铁正负极数越多,且正负极数尽量一致,即可增大范围)"
+            "The positive pole of a magnet",
+            "Magnets automatically pick up nearby drops",
+            "Range = (positive poles + negative poles) - (difference between positive and negative poles)",
+            "(The more poles, and the more evenly matched, the larger the range)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateCobalt);
 
     public static final MaterialTrait CORE_COBALT_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("磁铁(正极+)")
+        .setTraitName("Magnet (Positive +)")
         .setLore(
-            "磁铁的正极",
-            "磁铁可以自动吸收周围的掉落物",
-            "范围 = (磁铁正极数 + 磁铁负极数) - (磁铁正级数与负极数的差异)",
-            "(即磁铁正负极数越多,且正负极数尽量一致,即可增大范围)"
+            "The positive pole of a magnet",
+            "Magnets automatically pick up nearby drops",
+            "Range = (positive poles + negative poles) - (difference between positive and negative poles)",
+            "(The more poles, and the more evenly matched, the larger the range)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksCobalt);
 
     public static final MaterialTrait CORE_REINFORCED_ALLOY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("锤子")
+        .setTraitName("Hammer")
         .setLore(
-            "可挖掘 3x3x3 区域"
+            "Mines a 3x3x3 area"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::explosive);
 
@@ -926,10 +926,10 @@ public final class Traits {
         // Special Case - nested within plate mod. Will be moved when mods are changed to consumers
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("双倍强化")
+        .setTraitName("Double Reinforcement")
         .setLore(
-            "强化合金板模组拥有双倍效果",
-            "(只需5个即可不消耗耐久)"
+            "Reinforced Alloy Plate modifiers have double effect",
+            "(Only 5 are needed to stop using durability)"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::explosive);
 
@@ -937,54 +937,54 @@ public final class Traits {
         // Special Case - nested within plate mod. Will be moved when mods are changed to consumers
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("双倍强化")
+        .setTraitName("Double Reinforcement")
         .setLore(
-            "强化合金板模组拥有双倍效果",
-            "(只需5个即可不消耗耐久)"
+            "Reinforced Alloy Plate modifiers have double effect",
+            "(Only 5 are needed to stop using durability)"
         );
 
     public static final MaterialTrait CORE_REINFORCED_ALLOY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("防凋零")
+        .setTraitName("Wither Proof")
         .setLore(
-            "免疫凋零效果"
+            "Immune to Wither"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksReinforced);
 
     public static final MaterialTrait CORE_STRING_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("又不是不能用")
+        .setTraitName("It Still Works")
         .setLore(
-            "没有任何效果",
-            "能用就行了"
+            "No effect",
+            "Good Enough"
         );
 
     public static final MaterialTrait CORE_STRING_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("又不是不能用")
+        .setTraitName("It Still Works")
         .setLore(
-            "没有任何效果",
-            "能用就行了"
+            "No effect",
+            "Good Enough"
         );
 
     public static final MaterialTrait CORE_VINE_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("生长")
+        .setTraitName("Growth")
         .setLore(
-            "在白天缓慢修复工具"
+            "Slowly repairs the tool during the day"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::binderVine);
 
     public static final MaterialTrait CORE_VINE_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("生长")
+        .setTraitName("Growth")
         .setLore(
-            "在白天缓慢修复工具"
+            "Slowly repairs the tool during the day"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonVine);
 
@@ -992,120 +992,120 @@ public final class Traits {
     public static final MaterialTrait CORE_CRIMSON_ROOT_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("腐烂")
+        .setTraitName("Decay")
         .setLore(
-            "在夜间缓慢修复工具"
+            "Slowly repairs the tool at night"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::binderCrimsonRoot);
 
     public static final MaterialTrait CORE_CRIMSON_ROOT_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("腐烂")
+        .setTraitName("Decay")
         .setLore(
-            "在夜间缓慢修复工具"
+            "Slowly repairs the tool at night"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonCrimsonRoots);
 
     public static final MaterialTrait CORE_WARPED_ROOT_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("恢复")
+        .setTraitName("Recovery")
         .setLore(
-            "缓慢治疗玩家"
+            "Slowly heals the player"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::bindWarpedRoot);
 
     public static final MaterialTrait CORE_WARPED_ROOT_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("恢复")
+        .setTraitName("Recovery")
         .setLore(
-            "缓慢治疗玩家"
+            "Slowly heals the player"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonWarpedRoots);
 
     public static final MaterialTrait CORE_WEEPING_VINE_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("不祥之兆")
+        .setTraitName("Bad Omen")
         .setLore(
-            "我感觉很不好...",
-            "(获得不祥之兆效果)"
+            "I have a bad feeling about this...",
+            "(Grants Bad Omen)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::binderWeepingVine);
 
     public static final MaterialTrait CORE_WEEPING_VINE_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("不祥之兆")
+        .setTraitName("Bad Omen")
         .setLore(
-            "我感觉很不好...",
-            "(获得不祥之兆效果)"
+            "I have a bad feeling about this...",
+            "(Grants Bad Omen)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonWeepingVines);
 
     public static final MaterialTrait CORE_TWISTING_VINE_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("吸引")
+        .setTraitName("Attraction")
         .setLore(
-            "自动吸收周围5格内的掉落物"
+            "Automatically picks up drops within 5 blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::binderTwistingVine);
 
     public static final MaterialTrait CORE_TWISTING_VINE_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("吸引")
+        .setTraitName("Attraction")
         .setLore(
-            "自动吸收周围5格内的掉落物"
+            "Automatically picks up drops within 5 blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonTwistingWines);
 
     public static final MaterialTrait CORE_SLIME_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("弹性")
+        .setTraitName("Elastic")
         .setLore(
-            "-50% 摔落伤害"
+            "-50% fall damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::bindSlime);
 
     public static final MaterialTrait CORE_SLIME_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("弹性")
+        .setTraitName("Elastic")
         .setLore(
-            "-25% 摔落伤害"
+            "-25% fall damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::gambesonSlime);
 
     public static final MaterialTrait CORE_SILICON_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("缓慢学习")
+        .setTraitName("Slow Learner")
         .setLore(
-            "破坏方块时",
-            "+(5 * 工具等级)% 工具经验获取"
+            "When breaking blocks,",
+            "+(5 * tool level)% tool experience gain"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::bindSilicon);
 
     public static final MaterialTrait CORE_SILICON_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("缓慢学习")
+        .setTraitName("Slow Learner")
         .setLore(
-            "+(5 * 防具等级)% 防具经验获取"
+            "+(5 * armor level)% armor experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::gambesonSilicon);
 
     public static final MaterialTrait CORE_LEATHER_BINDER = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("厚皮革")
+        .setTraitName("Thick Leather")
         .setLore(
-            "+50% 工具经验获取"
+            "+50% tool experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::binderLeather)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::binderLeather);
@@ -1113,77 +1113,77 @@ public final class Traits {
     public static final MaterialTrait CORE_LEATHER_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("厚皮革")
+        .setTraitName("Thick Leather")
         .setLore(
-            "+10% 防具经验获取"
+            "+10% armor experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::gambesonLeather);
 
     public static final MaterialTrait CORE_FERROSILICON_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("氢气")
+        .setTraitName("Hydrogen")
         .setLore(
-            "受到伤害时",
-            "获得飘浮效果"
+            "When taking damage,",
+            "Grants Levitation"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::headFerrosilicon);
 
     public static final MaterialTrait CORE_FERROSILICON_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("太阳能")
+        .setTraitName("Solar Power")
         .setLore(
-            "在白天持续恢复耐久"
+            "Continuously restores durability during the day"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateFerrosilicon);
 
     public static final MaterialTrait CORE_FERROSILICON_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("魔童")
+        .setTraitName("Magic Child")
         .setLore(
-            "获得1层魔童效果",
-            "当拥有4层及以上的魔童效果时",
-            "击退周围5格内的所有的生物",
-            "(凋灵与末影龙除外)"
+            "Gain 1 stack of the Magic Child effect",
+            "With 4 or more stacks of the Magic Child effect,",
+            "knocks back all creatures within 5 blocks",
+            "(except the Wither and the Ender Dragon)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::brightBurn);
 
     public static final MaterialTrait CORE_REDSTONE_ALLOY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("电棍")
+        .setTraitName("Stun Baton")
         .setLore(
-            "有几率在命中生物时召唤闪电"
+            "Chance to summon lightning when hitting a creature"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodRedstoneAlloy);
 
     public static final MaterialTrait CORE_REDSTONE_ALLOY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("充能")
+        .setTraitName("Charge")
         .setLore(
-            "在 5x2x5 范围内随机充能方块",
-            "(激活红石信号)"
+            "Randomly charges blocks in a 5x2x5 area",
+            "(activates a redstone signal)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateRedstoneAlloy);
 
     public static final MaterialTrait CORE_REDSTONE_ALLOY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("谁还要压力板?")
+        .setTraitName("Who Needs Pressure Plates?")
         .setLore(
-            "你脚下的方块是充能的"
+            "The block under your feet is charged"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksRedstoneAlloy);
 
     public static final MaterialTrait CORE_BOOMERITE_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("梯子模拟器™")
+        .setTraitName("Ladder Simulator™")
         .setLore(
-            "右键点击时生成梯子"
+            "Places a ladder on right click"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::headBoomerite);
 
@@ -1192,35 +1192,35 @@ public final class Traits {
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
         .setTraitName("Go Boomer")
         .setLore(
-            "警告: 即将发生爆炸"
+            "Warning: an explosion is imminent"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateBoomerite);
 
     public static final MaterialTrait CORE_SEFIRITE_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("庆祝")
+        .setTraitName("Celebration")
         .setLore(
-            "是时候庆祝一下Sefi的生日了"
+            "Time to celebrate Sefi's birthday"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::headSefirite);
 
     public static final MaterialTrait CORE_CRINGLEIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("庆祝节日")
+        .setTraitName("Celebrate the Holidays")
         .setLore(
-            "一起来庆祝圣诞节吧!"
+            "Let's celebrate Christmas together!"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksCringleium);
 
     public static final MaterialTrait CORE_LOVE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("这是你要的一切")
+        .setTraitName("This is all you wanted")
         .setLore(
-            "你被关爱了",
-            "(获得生命回复效果)"
+            "You are loved",
+            "(Grants Regeneration)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksLove);
 
@@ -1237,21 +1237,21 @@ public final class Traits {
     public static final MaterialTrait CORE_SMITHIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("坚毅")
+        .setTraitName("Fortitude")
         .setLore(
-            "有 50% 几率不消耗耐久。"
+            "50% chance to not use durability."
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headSmithium);
 
     public static final MaterialTrait CORE_SMITHIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("勤勉")
+        .setTraitName("Diligence")
         .setLore(
-            "Shift + 右键点击来激活急速爆裂效果，持续30秒。",
-            "急速爆裂效果生效期间，",
-            "每破坏一个方块有 [50 ÷ 急迫等级]% 几率",
-            "增加1级急迫效果，最高为急迫 10。冷却时间5分钟。"
+            "Shift + Right Click to activate Rapid Burst for 30 seconds.",
+            "While Rapid Burst is active,",
+            "each block broken has a [50 / Haste level]% chance to",
+            "raise Haste by 1 level, up to Haste 10. Cooldown: 5 minutes."
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::rodSmithium)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::rodSmithium);
@@ -1259,28 +1259,28 @@ public final class Traits {
     public static final MaterialTrait CORE_SMITHIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("抗热")
+        .setTraitName("Heat Resistance")
         .setLore(
-            "有 25% 几率无视火焰/岩浆伤害。"
+            "25% chance to ignore fire/lava damage."
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::platesSmithium);
 
     public static final MaterialTrait CORE_SMITHIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("工匠技术")
+        .setTraitName("Craftsmanship")
         .setLore(
-            "有 25% 几率返还维修花费。"
+            "25% chance to refund the repair cost."
         );
 
     public static final MaterialTrait CORE_ANNIVERSARIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.CORE_NOTE)
-        .setTraitName("粘液科技10周年!")
+        .setTraitName("Slimefun 10th Anniversary!")
         .setLore(
-            "庆祝粘液科技10周年!",
+            "Celebrating 10 years of Slimefun!",
             "",
-            "需要全套护甲才能生效."
+            "Requires a full set of armor to take effect."
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateAnniversary);
 
@@ -1291,168 +1291,168 @@ public final class Traits {
     public static final MaterialTrait INFINITY_VOID_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("虚空矿工")
+        .setTraitName("Void Miner")
         .setLore(
-            "在挖掘时有几率掉落随机的矿产"
+            "Chance to drop random ores while mining"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headVoid);
 
     public static final MaterialTrait INFINITY_VOID_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("虚空恐惧")
+        .setTraitName("Void Terror")
         .setLore(
-            "+150% 输出伤害",
-            "在末地时:",
-            "+250% 输出伤害"
+            "+150% damage dealt",
+            "In the End:",
+            "+250% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodVoid);
 
     public static final MaterialTrait INFINITY_VOID_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("虚空行者")
+        .setTraitName("Void Walker")
         .setLore(
-            "虚空不再是你的敌人",
-            "(落入虚空时自动传送至当前位置向上200格的位置)"
+            "The void is no longer your enemy",
+            "(When falling into the void, you are teleported 200 blocks above your position)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateVoid);
 
     public static final MaterialTrait INFINITY_VOID_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("末地领主")
+        .setTraitName("End Lord")
         .setLore(
-            "-10% 来自末影龙,末影人,潜影贝的伤害"
+            "-10% damage from Ender Dragons, Endermen and Shulkers"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksVoid);
 
     public static final MaterialTrait INFINITY_MAGSTEEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("真的是不锈钢")
+        .setTraitName("Truly Stainless")
         .setLore(
-            "很像不锈钢,但真的是可以抵挡鲜血",
-            "(更炫酷的视觉效果)"
+            "Looks like stainless steel, but it really can withstand blood",
+            "(fancier visual effects)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headMagSteel);
 
     public static final MaterialTrait INFINITY_MAGSTEEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("燃烧")
+        .setTraitName("Burning")
         .setLore(
-            "有(工具等级 x 5)%的几率",
-            "让敌人着火"
+            "(Tool level x 5)% chance to",
+            "set enemies on fire"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headMagnesium);
 
     public static final MaterialTrait INFINITY_MAGSTEEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("暗淡")
+        .setTraitName("Dull")
         .setLore(
-            "-20% 输出伤害",
-            "+20% 防具经验获取"
+            "-20% damage dealt",
+            "+20% armor experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksCopper);
 
     public static final MaterialTrait INFINITY_MAGSTEEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("防御")
+        .setTraitName("Defense")
         .setLore(
-            "受到伤害时,有5%的几率",
-            "免疫伤害并获得伤害吸收效果"
+            "When taking damage, 5% chance to",
+            "ignore the damage and gain Absorption"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMagSteel);
 
     public static final MaterialTrait INFINITY_TITANIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("双倍强化")
+        .setTraitName("Double Reinforcement")
         .setLore(
-            "强化合金板模组拥有双倍效果",
-            "(只需5个即可不消耗耐久)"
+            "Reinforced Alloy Plate modifiers have double effect",
+            "(Only 5 are needed to stop using durability)"
         );
 
     public static final MaterialTrait INFINITY_TITANIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("耐用")
+        .setTraitName("Durable")
         .setLore(
-            "工具损坏时依然可用,但:",
-            "-50% 输出伤害",
-            "获得挖掘疲劳效果",
-            "无法获得工具经验"
+            "The tool still works when broken, but:",
+            "-50% damage dealt",
+            "Grants Mining Fatigue",
+            "Cannot gain tool experience"
         );
 
     public static final MaterialTrait INFINITY_TITANIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("地精")
+        .setTraitName("Gnome")
         .setLore(
-            "在挖矿时有几率找到额外的物品",
-            "该几率可以叠加"
+            "Chance to find extra items while mining",
+            "This chance stacks"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::linksHardened);
 
     public static final MaterialTrait INFINITY_TITANIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("防火")
+        .setTraitName("Fireproof")
         .setLore(
-            "免疫来自火焰、岩浆与岩浆块的伤害"
+            "Immune to damage from fire, lava and magma blocks"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksTitanium);
 
     public static final MaterialTrait INFINITY_IRON_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("稳定 II")
+        .setTraitName("Stable II")
         .setLore(
-            "还是没有特性"
+            "Still no traits"
         );
 
     public static final MaterialTrait INFINITY_IRON_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("锋利 1 II")
+        .setTraitName("Sharp 1 II")
         .setLore(
-            "获得力量II效果 (可叠加)",
-            "(不要在意这糟糕的名字)"
+            "Grants Strength II (stackable)",
+            "(Ignore the terrible name)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingIron);
 
     public static final MaterialTrait INFINITY_IRON_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("坚固 II")
+        .setTraitName("Sturdy II")
         .setLore(
-            "爆炸将治疗你",
-            "而不会造成伤害"
+            "Explosions will heal you",
+            "instead of hurting you"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingIron);
 
     public static final MaterialTrait INFINITY_IRON_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("腐蚀 II")
+        .setTraitName("Corrosive II")
         .setLore(
-            "-10% 输出伤害",
-            "+10% 玩家经验获取"
+            "-10% damage dealt",
+            "+10% player experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksSingIron);
 
     public static final MaterialTrait INFINITY_GOLD_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("金色面纱 II")
+        .setTraitName("Golden Veil II")
         .setLore(
-            "获得隐身效果",
+            "Grants Invisibility",
             "",
-            "应用在武器上时: ",
-            "+50% 输出伤害"
+            "When applied to a weapon: ",
+            "+50% damage dealt"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headSingGold)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingGold);
@@ -1460,39 +1460,39 @@ public final class Traits {
     public static final MaterialTrait INFINITY_GOLD_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("闪闪发光 II")
+        .setTraitName("Shiny II")
         .setLore(
-            "获得彩虹发光效果"
+            "Grants a rainbow Glowing effect"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingGold);
 
     public static final MaterialTrait INFINITY_GOLD_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("繁荣 II")
+        .setTraitName("Prosperity II")
         .setLore(
-            "在受到伤害时",
-            "有1%几率掉落1-4个金粒"
+            "When taking damage,",
+            "1% chance to drop 1-4 gold nuggets"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingGold);
 
     public static final MaterialTrait INFINITY_GOLD_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("来个交易 II")
+        .setTraitName("Let's Make a Deal II")
         .setLore(
-            "猪灵会被你深深地吸引",
-            "(周围5格内的猪灵不会攻击你)"
+            "Piglins are strongly attracted to you",
+            "(Piglins within 5 blocks will not attack you)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksSingGold);
 
     public static final MaterialTrait INFINITY_COPPER_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("这是个脑力活 II")
+        .setTraitName("Brain Work II")
         .setLore(
-            "+200% 工具经验获取",
-            "-50% 输出伤害"
+            "+200% tool experience gain",
+            "-50% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingCopper)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headSingCopper);
@@ -1501,19 +1501,19 @@ public final class Traits {
         // Special case, handled in Experience.java
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("经验传导 II")
+        .setTraitName("Experience Conduit II")
         .setLore(
-            "所有工具经验转化为玩家经验",
-            "并获得额外50%的加成"
+            "All tool experience is converted to player experience",
+            "and gain an extra 50% bonus"
         );
 
     public static final MaterialTrait INFINITY_COPPER_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("新手 II")
+        .setTraitName("Novice II")
         .setLore(
-            "+40% 防具经验获取",
-            "+50% 承受伤害"
+            "+40% armor experience gain",
+            "+50% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingCopper)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateSingCopper);
@@ -1521,47 +1521,47 @@ public final class Traits {
     public static final MaterialTrait INFINITY_COPPER_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("暗淡 II")
+        .setTraitName("Dull II")
         .setLore(
-            "-20% 输出伤害",
-            "+40% 防具经验获取"
+            "-20% damage dealt",
+            "+40% armor experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksSingCopper);
 
     public static final MaterialTrait INFINITY_LEAD_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("剧毒 II")
+        .setTraitName("Venomous II")
         .setLore(
-            "命中时有50%的几率附加中毒II效果"
+            "50% chance to apply Poison II on hit"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingLead);
 
     public static final MaterialTrait INFINITY_LEAD_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("蚂蟥 II")
+        .setTraitName("Leech II")
         .setLore(
-            "获得额外血量",
-            "(获得生命提升II效果)"
+            "Grants extra health",
+            "(Grants Health Boost II)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingLead);
 
     public static final MaterialTrait INFINITY_LEAD_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("生病了 II")
+        .setTraitName("Sickly II")
         .setLore(
-            "铅制防具真的不是个好主意"
+            "Lead armor really is not a good idea"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateSingLead);
 
     public static final MaterialTrait INFINITY_LEAD_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("生病了 II")
+        .setTraitName("Sickly II")
         .setLore(
-            "铅制防具真的不是个好主意"
+            "Lead armor really is not a good idea"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksSingLead);
 
@@ -1569,30 +1569,30 @@ public final class Traits {
         // Special Case, handled in Experience.java
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("附魔 II")
+        .setTraitName("Enchanting II")
         .setLore(
-            "-50% 工具经验获取",
-            "工具升级时获得1-3个随机附魔",
-            "附魔可能并不适用于该工具"
+            "-50% tool experience gain",
+            "Gain 1-3 random enchantments when the tool levels up",
+            "The enchantment may not be applicable to the tool"
         );
 
     public static final MaterialTrait INFINITY_SILVER_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("轻触 II")
+        .setTraitName("Light Touch II")
         .setLore(
-            "你感觉更加轻松了",
-            "(免疫摔落伤害)"
+            "You feel even lighter",
+            "(Immune to fall damage)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::rodSingSilver);
 
     public static final MaterialTrait INFINITY_SILVER_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("导电 II")
+        .setTraitName("Conductive II")
         .setLore(
-            "被闪电击中时可获得治疗",
-            "并在周围生成闪电风暴"
+            "Heals you when struck by lightning",
+            "and creates a lightning storm around you"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingSilver);
 
@@ -1600,28 +1600,28 @@ public final class Traits {
         // Special Case, handled in Experience.java
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("附魔 II")
+        .setTraitName("Enchanting II")
         .setLore(
-            "防具升级时获得1-3个随机附魔",
-            "附魔可能并不适用于该防具"
+            "Gain 1-3 random enchantments when the armor levels up",
+            "The enchantment may not be applicable to the armor"
         );
 
     public static final MaterialTrait INFINITY_ALUMINUM_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("再生资源 II")
+        .setTraitName("Renewable II")
         .setLore(
-            "使用时有33%的几率恢复耐久"
+            "33% chance to restore durability on use"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headSingAluminum);
 
     public static final MaterialTrait INFINITY_ALUMINUM_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("柔韧 II")
+        .setTraitName("Flexible II")
         .setLore(
-            "+100% 耐久消耗",
-            "+100% 工具经验获取"
+            "+100% durability use",
+            "+100% tool experience gain"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::rodSingAluminum)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::rodSingAluminum)
@@ -1630,10 +1630,10 @@ public final class Traits {
     public static final MaterialTrait INFINITY_ALUMINUM_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("快跑 II")
+        .setTraitName("Run II")
         .setLore(
-            "+50% 承受伤害",
-            "获得速度II效果"
+            "+50% damage taken",
+            "Grants Speed II"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateSingAluminium)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingAluminium);
@@ -1641,19 +1641,19 @@ public final class Traits {
     public static final MaterialTrait INFINITY_ALUMINUM_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("快速修复 II")
+        .setTraitName("Quick Repair II")
         .setLore(
-            "只需要1个任意材质的修复工具即可完全修复"
+            "Only 1 repair kit of any material is needed for a full repair"
         );
 
     public static final MaterialTrait INFINITY_TIN_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("幸运 II")
+        .setTraitName("Lucky II")
         .setLore(
-            "-50% 输出伤害",
-            "获得幸运II效果",
-            "获得速度II效果"
+            "-50% damage dealt",
+            "Grants Luck II",
+            "Grants Speed II"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingTin)
         .addConsumer(TraitEventType.TICK, TickEvents::headSingTin);
@@ -1661,98 +1661,98 @@ public final class Traits {
     public static final MaterialTrait INFINITY_TIN_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("罐头 II")
+        .setTraitName("Canned II")
         .setLore(
-            "饥饿度不会下降"
+            "Hunger does not drop"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingTin);
 
     public static final MaterialTrait INFINITY_TIN_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("抗毒 II")
+        .setTraitName("Antidote II")
         .setLore(
-            "免疫中毒、饥饿、虚弱效果",
-            "中毒效果会治疗你"
+            "Immune to Poison, Hunger and Weakness",
+            "Poison heals you instead"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateSingTin);
 
     public static final MaterialTrait INFINITY_TIN_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("承伤 II")
+        .setTraitName("Tank II")
         .setLore(
-            "当受到伤害时,获得伤害吸收II效果"
+            "Grants Absorption II when taking damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksSingTin);
 
     public static final MaterialTrait INFINITY_ZINC_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("海豚的恩惠 II")
+        .setTraitName("Dolphin's Grace II")
         .setLore(
-            "激活海豚的力量!更多的力量!",
-            "(获得海豚的恩惠II效果)"
+            "Unleash the power of the dolphin! More power!",
+            "(Grants Dolphin's Grace II)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headSingZinc);
 
     public static final MaterialTrait INFINITY_ZINC_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("飘浮 II")
+        .setTraitName("Float II")
         .setLore(
-            "蹲下时让你变得比空气还轻",
-            "(获得飘浮II效果)"
+            "Makes you lighter than air while sneaking",
+            "(Grants Levitation II)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingZinc);
 
     public static final MaterialTrait INFINITY_ZINC_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("偷袭 II")
+        .setTraitName("Backstab II")
         .setLore(
-            "当目标看向别处时,",
-            "+100% 对其造成的伤害",
-            "(看向别处的判定范围更广)"
+            "When the target is looking away,",
+            "+100% damage dealt to it",
+            "(The look-away check has a wider range)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateSingZinc);
 
     public static final MaterialTrait INFINITY_ZINC_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("针灸 II")
+        .setTraitName("Acupuncture II")
         .setLore(
-            "免疫来自仙人掌的伤害",
-            "来自仙人掌的伤害可以治疗你"
+            "Immune to cactus damage",
+            "Cactus damage heals you"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksSingZinc);
 
     public static final MaterialTrait INFINITY_MAGNESIUM_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("燃烧 II")
+        .setTraitName("Burning II")
         .setLore(
-            "有(工具等级 x 10)%的几率",
-            "让敌人着火更长时间"
+            "(Tool level x 10)% chance to",
+            "set enemies on fire for longer"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingMagnesium);
 
     public static final MaterialTrait INFINITY_MAGNESIUM_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("磁铁 II")
+        .setTraitName("Magnet II")
         .setLore(
-            "随机捡起附近10格范围内的物品"
+            "Randomly picks up items within 10 blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSingMagnesium);
 
     public static final MaterialTrait INFINITY_MAGNESIUM_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("快溜 II")
+        .setTraitName("Slip Away II")
         .setLore(
-            "-50% 输出伤害",
-            "获得速度II效果"
+            "-50% damage dealt",
+            "Grants Speed II"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateSingMagnesium)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateSingMagnesium);
@@ -1760,21 +1760,21 @@ public final class Traits {
     public static final MaterialTrait INFINITY_MAGNESIUM_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("镁地™夜视 II")
+        .setTraitName("Magnesi™ Night Vision II")
         .setLore(
-            "获得夜视效果",
-            "并标记出周围10格内所有生物"
+            "Grants Night Vision",
+            "and highlights all creatures within 10 blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksSingMagnesium);
 
     public static final MaterialTrait INFINITY_MYTHRIL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("精灵疾驰")
+        .setTraitName("Elven Gallop")
         .setLore(
-            "+50% 耐久消耗",
-            "获得急迫II效果",
-            "获得速度效果"
+            "+50% durability use",
+            "Grants Haste II",
+            "Grants Speed"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headMythril)
         .addConsumer(TraitEventType.TICK, TickEvents::headMythril);
@@ -1782,44 +1782,44 @@ public final class Traits {
     public static final MaterialTrait INFINITY_MYTHRIL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("贡多林刺针")
+        .setTraitName("Gondolin Sting")
         .setLore(
-            "击退附近所有的敌对生物"
+            "Knocks back all nearby hostile creatures"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodMythril);
 
     public static final MaterialTrait INFINITY_MYTHRIL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("魔童")
+        .setTraitName("Magic Child")
         .setLore(
-            "获得1层魔童效果",
-            "当拥有4层及以上的魔童效果时",
-            "击退周围5格内的所有的敌对生物",
-            "(凋灵与末影龙除外)"
+            "Gain 1 stack of the Magic Child effect",
+            "With 4 or more stacks of the Magic Child effect,",
+            "Knocks back all hostile creatures within 5 blocks",
+            "(except the Wither and the Ender Dragon)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::brightBurn);
 
     public static final MaterialTrait INFINITY_MYTHRIL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("野性的呼唤")
+        .setTraitName("Call of the Wild")
         .setLore(
-            "当受到伤害时",
-            "有几率召唤一只狼来帮助你"
+            "When taking damage,",
+            "chance to summon a wolf to help you"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMythril);
 
     public static final MaterialTrait INFINITY_ADAMANTITE_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("神秘")
+        .setTraitName("Mystic")
         .setLore(
-            "挖矿时: ",
-            "+100% 玩家经验获取",
+            "When mining: ",
+            "+100% player experience gain",
             "",
-            "击杀生物时: ",
-            "+50% 玩家经验获取"
+            "When killing creatures: ",
+            "+50% player experience gain"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headAdamantite)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headAdamantite);
@@ -1827,28 +1827,28 @@ public final class Traits {
     public static final MaterialTrait INFINITY_ADAMANTITE_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("坚硬")
+        .setTraitName("Hardened")
         .setLore(
-            "免疫爆炸伤害"
+            "Immune to explosion damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::rodAdamantite);
 
     public static final MaterialTrait INFINITY_ADAMANTITE_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("射歪了")
+        .setTraitName("Missed Shot")
         .setLore(
-            "-25% 来自弹射物的伤害"
+            "-25% projectile damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateAdamantite);
 
     public static final MaterialTrait INFINITY_ADAMANTITE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("有经验的")
+        .setTraitName("Experienced")
         .setLore(
-            "+10% 工具经验获取",
-            "+10% 玩家经验获取"
+            "+10% tool experience gain",
+            "+10% player experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksAdamantite)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::linksAdamantite);
@@ -1856,169 +1856,169 @@ public final class Traits {
     public static final MaterialTrait INFINITY_MAGNONIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("宽宏大量")
+        .setTraitName("Generous")
         .setLore(
-            "你真的太棒了",
-            "谢谢你"
+            "You are really awesome",
+            "Thank you"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headMagnonium);
 
     public static final MaterialTrait INFINITY_MAGNONIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("炽热")
+        .setTraitName("Blazing")
         .setLore(
-            "可熔炼掉落物"
+            "Smelts drops"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headCorbronze);
 
     public static final MaterialTrait INFINITY_MAGNONIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("逃脱")
+        .setTraitName("Escape")
         .setLore(
-            "受到伤害时随机传送到附近",
-            "(CD: 10秒)"
+            "Teleports you randomly nearby when taking damage",
+            "(Cooldown: 10 seconds)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksAluBrass);
 
     public static final MaterialTrait INFINITY_MAGNONIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("有氧")
+        .setTraitName("Aerobic")
         .setLore(
-            "谁需要它呢?",
-            "(免疫溺水伤害)"
+            "Who needs it?",
+            "(Immune to drowning damage)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMagnonium);
 
     public static final MaterialTrait INFINITY_FORTUNE_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("幸运")
+        .setTraitName("Lucky")
         .setLore(
-            "获得双倍掉落物",
-            "可与青金石模组叠加"
+            "Double drops",
+            "Stacks with the Lapis Lazuli modifier"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headFortune);
 
     public static final MaterialTrait INFINITY_FORTUNE_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("商人面纱")
+        .setTraitName("Merchant's Veil")
         .setLore(
-            "没有副作用的隐身",
-            "(获得隐身III效果)"
+            "Invisibility without side effects",
+            "(Grants Invisibility III)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodFortune);
 
     public static final MaterialTrait INFINITY_FORTUNE_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("多么幸运")
+        .setTraitName("How Lucky")
         .setLore(
-            "受到1点以上(初始)伤害时",
-            "有0.5%的几率获得一件礼物"
+            "When taking more than 1 (initial) damage,",
+            "0.5% chance to receive a gift"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateFortune);
 
     public static final MaterialTrait INFINITY_FORTUNE_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("鲜花")
+        .setTraitName("Flowers")
         .setLore(
-            "在行走时有几率让周围的草地上开花"
+            "Chance to make flowers bloom on nearby grass while walking"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateAluBronze);
 
     public static final MaterialTrait INFINITY_MAGIC_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("魔术戏法")
+        .setTraitName("Magic Trick")
         .setLore(
-            "对周围所有生物随机释放魔术戏法,包括:",
-            "- 击退",
-            "- 中毒",
-            "- 随机传送",
-            "- 着火",
-            "- 速度"
+            "Casts a random magic trick on all nearby creatures, including:",
+            "- Knockback",
+            "- Poison",
+            "- Random teleport",
+            "- Fire",
+            "- Speed"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headMagic);
 
     public static final MaterialTrait INFINITY_MAGIC_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("揭露秘密")
+        .setTraitName("Reveal Secrets")
         .setLore(
-            "标记出周围10格内的所有的生物(也许不一定是)"
+            "Highlights all creatures within 10 blocks (maybe not only creatures)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodMagic);
 
     public static final MaterialTrait INFINITY_MAGIC_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("巫师袍")
+        .setTraitName("Wizard Robe")
         .setLore(
-            "造成伤害时",
-            "有几率释放魔法"
+            "When dealing damage,",
+            "chance to cast a spell"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateMagic);
 
     public static final MaterialTrait INFINITY_MAGIC_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("魔法薄荷")
+        .setTraitName("Magic Mint")
         .setLore(
-            "免疫龙息伤害"
+            "Immune to dragon breath damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMagic);
 
     public static final MaterialTrait INFINITY_EARTH_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("撼地者")
+        .setTraitName("Earthshaker")
         .setLore(
-            "击退并禁锢命中的生物"
+            "Knocks back and immobilizes creatures you hit"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headEarth);
 
     public static final MaterialTrait INFINITY_EARTH_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("粉碎机")
+        .setTraitName("Pulverizer")
         .setLore(
-            "破坏方块时的掉落物",
-            "就像经过了粉碎机一样"
+            "Blocks you break drop items",
+            "as if they went through a pulverizer"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::rodEarth);
 
     public static final MaterialTrait INFINITY_EARTH_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("岩浆行者")
+        .setTraitName("Magma Walker")
         .setLore(
-            "脚下的岩浆变为岩浆块"
+            "Lava under your feet turns into magma blocks"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateEarth);
 
     public static final MaterialTrait INFINITY_EARTH_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("自然法则")
+        .setTraitName("Law of Nature")
         .setLore(
-            "右键点击时,喂食周围的两只动物",
-            "(CD: 2分钟)",
-            "无论是否喂食成功,该效果都会进入冷却"
+            "On right click, feeds two nearby animals",
+            "(Cooldown: 2 minutes)",
+            "The cooldown starts whether or not feeding succeeds"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::linksEarth);
 
     public static final MaterialTrait INFINITY_METAL_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("干净利落")
+        .setTraitName("Clean Cut")
         .setLore(
-            "+100% 输出伤害",
-            "获得急迫II效果"
+            "+100% damage dealt",
+            "Grants Haste II"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headMetal)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headMetal);
@@ -2026,10 +2026,10 @@ public final class Traits {
     public static final MaterialTrait INFINITY_METAL_SINGULARITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("经验导体")
+        .setTraitName("Experience Conductor")
         .setLore(
-            "所有玩家经验以10:1的比例",
-            "转化为工具经验"
+            "All player experience is converted to tool experience",
+            "at a 10:1 ratio"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::rodMetal)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodMetal);
@@ -2037,51 +2037,51 @@ public final class Traits {
     public static final MaterialTrait INFINITY_METAL_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("圆桌骑士")
+        .setTraitName("Knights of the Round Table")
         .setLore(
-            "受到伤害时有几率",
-            "在周围生成圆桌骑士",
-            "(好吧,是铁傀儡)"
+            "Chance when taking damage to",
+            "spawn knights of the round table around you",
+            "(OK, they are iron golems)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateMetal);
 
     public static final MaterialTrait INFINITY_METAL_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("闪光弹")
+        .setTraitName("Flashbang")
         .setLore(
-            "受到伤害时,有几率",
-            "反弹伤害并使攻击者眩晕"
+            "When taking damage, chance to",
+            "reflect the damage and stun the attacker"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMetal);
 
     public static final MaterialTrait INFINITY_INFINITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("无尽")
+        .setTraitName("Infinity")
         .setLore(
-            "这件工具获得了永生..."
+            "This tool has gained immortality..."
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headInfinity);
 
     public static final MaterialTrait INFINITY_INFINITY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("概念性防御")
+        .setTraitName("Conceptual Defense")
         .setLore(
-            "-50% 承受伤害"
+            "-50% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::rodInfinity);
 
     public static final MaterialTrait INFINITY_INFINITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("无尽反应盔甲")
+        .setTraitName("Infinity Reactive Armor")
         .setLore(
-            "每次承受伤害的10%会被存储",
-            "最多可存储10点伤害(5颗心)",
-            "右键点击对周围所有生物",
-            "释放存储的伤害"
+            "10% of every hit taken is stored",
+            "Stores up to 10 damage (5 hearts)",
+            "Right click to release the stored damage",
+            "on all nearby creatures"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateInfinity)
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::plateInfinity);
@@ -2089,21 +2089,21 @@ public final class Traits {
     public static final MaterialTrait INFINITY_INFINITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("衔尾蛇")
+        .setTraitName("Ouroboros")
         .setLore(
-            "有20%的几率反弹承受的伤害"
+            "20% chance to reflect the damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksInfinity);
 
     public static final MaterialTrait INFINITY_INFINITY_SINGULARITY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("断点")
+        .setTraitName("Breakpoint")
         .setLore(
-            "无法破坏",
-            "+200% 输出伤害",
-            "+200% 工具经验获取",
-            "可挖掘 3x3x3 区域"
+            "Unbreakable",
+            "+200% damage dealt",
+            "+200% tool experience gain",
+            "Mines a 3x3x3 area"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headSingInfinity)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSingInfinity)
@@ -2112,21 +2112,21 @@ public final class Traits {
     public static final MaterialTrait INFINITY_INFINITY_SINGULARITY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("无尽力量")
+        .setTraitName("Infinite Power")
         .setLore(
-            "每承受2000点伤害(减伤计算前)",
-            "可以获得一个新的随机附魔",
-            "无等级上限"
+            "For every 2000 damage taken (before reduction)",
+            "gain a new random enchantment",
+            "No level cap"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingInfinity);
 
     public static final MaterialTrait INFINITY_INFINITY_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
-        .setTraitName("无尽防御")
+        .setTraitName("Infinity Defense")
         .setLore(
-            "当装备全套包含无尽防御的防具时",
-            "所有承受的伤害均减少至1点"
+            "When wearing a full set of armor with Infinity Defense,",
+            "all damage taken is reduced to 1"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksSingInfinity);
 
@@ -2134,12 +2134,12 @@ public final class Traits {
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
         .setSponsoredBy("Bunkky/ReasonFoundDecoy")
-        .setTraitName("龙之愤怒")
+        .setTraitName("Dragon's Wrath")
         .setLore(
-            "当被末影龙击中后,获得龙之愤怒效果,",
-            "每层增加10%对末影龙的伤害,持续15秒,无上限.",
-            "层数可叠加，2层为20%，3层为30%，以此类推",
-            "叠加层数后重置持续时间."
+            "After being hit by the Ender Dragon, gain Dragon's Wrath,",
+            "each stack adds 10% damage to the Ender Dragon for 15 seconds, with no limit.",
+            "Stacks add up: 2 stacks = 20%, 3 stacks = 30%, and so on",
+            "Gaining a stack resets the duration."
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::headReinforcedDraconium)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headReinforcedDraconium);
@@ -2151,42 +2151,42 @@ public final class Traits {
     public static final MaterialTrait LITE_RUBBER_BINDING = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("绝缘")
+        .setTraitName("Insulated")
         .setLore(
-            "免疫闪电伤害"
+            "Immune to lightning damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::bindRubber);
 
     public static final MaterialTrait LITE_RUBBER_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("出汗")
+        .setTraitName("Sweaty")
         .setLore(
-            "橡胶护身软甲真的太热了!"
+            "Rubber gambesons are really hot!"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonRubber);
 
     public static final MaterialTrait LITE_REFINED_IRON_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("真的稳定")
+        .setTraitName("Truly Stable")
         .setLore(
-            "真的没有特性",
-            "不过也许升级后会有呢?",
+            "Truly no traits",
+            "But maybe it will have some after leveling up?",
             "",
-            "工具等级满10级后:",
-            "+(工具等级 * 10)% 输出伤害"
+            "After the tool reaches level 10:",
+            "+(tool level * 10)% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headRefinedIron);
 
     public static final MaterialTrait LITE_REFINED_IRON_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("不知礼，无以立也")
+        .setTraitName("Without Etiquette, One Cannot Stand")
         .setLore(
-            "获得速度效果",
-            "+50% 输出伤害",
-            "你的战斗过程将变得炫酷"
+            "Grants Speed",
+            "+50% damage dealt",
+            "Your fights will look cool"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodRefinedIron)
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::rodRefinedIron)
@@ -2195,45 +2195,45 @@ public final class Traits {
     public static final MaterialTrait LITE_REFINED_IRON_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("王牌特工")
+        .setTraitName("Ace Agent")
         .setLore(
-            "需要满足以下全部条件才能生效:",
-            "- 装备全套有王牌特工特性的盔甲",
-            "- 熟知礼仪 (不知礼，无以立也)",
+            "All of the following are required:",
+            "- Wear a full set of armor with the Ace Agent trait",
+            "- Know your etiquette (Without Etiquette, One Cannot Stand)",
             "",
-            "右键点击时召唤毁灭阵",
-            "对阵中的所有生物造成伤害",
-            "(CD: 20分钟)"
+            "Right click to summon a ring of destruction",
+            "that damages all creatures inside",
+            "(Cooldown: 20 minutes)"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::plateRefinedIron);
 
     public static final MaterialTrait LITE_REFINED_IRON_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("看不到我")
+        .setTraitName("Can't See Me")
         .setLore(
-            "攻击者获得失明效果"
+            "The attacker is blinded"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksRefinedIron);
 
     public static final MaterialTrait LITE_MIXED_METAL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("合金")
+        .setTraitName("Alloy")
         .setLore(
-            "随机获得其冶炼材料的特性",
-            "但效果减半",
-            "(随机获得速度,防火,幸运效果)"
+            "Randomly gains traits of its smelted materials",
+            "but at half effect",
+            "(Randomly grants Speed, Fire Resistance, Luck)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::headMixedMetal);
 
     public static final MaterialTrait LITE_MIXED_METAL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("倒霉鬼")
+        .setTraitName("Unlucky")
         .setLore(
-            "+50% 输出伤害",
-            "获得厄运III效果"
+            "+50% damage dealt",
+            "Grants Bad Luck III"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headBrass)
         .addConsumer(TraitEventType.TICK, TickEvents::headBrass);
@@ -2241,10 +2241,10 @@ public final class Traits {
     public static final MaterialTrait LITE_MIXED_METAL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("有经验的")
+        .setTraitName("Experienced")
         .setLore(
-            "+10% 工具经验获取",
-            "+10% 玩家经验获取"
+            "+10% tool experience gain",
+            "+10% player experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksAdamantite)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::linksAdamantite);
@@ -2252,30 +2252,30 @@ public final class Traits {
     public static final MaterialTrait LITE_MIXED_METAL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("混乱")
+        .setTraitName("Chaos")
         .setLore(
-            "受到攻击时",
-            "有几率与攻击者互换位置"
+            "When attacked,",
+            "chance to swap places with the attacker"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMixedMetal);
 
     public static final MaterialTrait LITE_ADVANCED_ALLOY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("散射")
+        .setTraitName("Scatter")
         .setLore(
-            "攻击时对周围所有生物同时造成伤害",
-            "散射的伤害不会受到其他特性或模组的影响"
+            "Attacks damage all nearby creatures at the same time",
+            "Scatter damage is not affected by other traits or modifiers"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headAdvancedAlloy);
 
     public static final MaterialTrait LITE_ADVANCED_ALLOY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("高负荷")
+        .setTraitName("Overload")
         .setLore(
-            "每损失50点耐久,会",
-            "消耗一块铁锭来恢复50点耐久"
+            "For every 50 durability lost,",
+            "consumes an iron ingot to restore 50 durability"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::rodAdvancedAlloy);
 
@@ -2283,70 +2283,70 @@ public final class Traits {
         // Event More Advanced (mod affector)
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("更加高级")
+        .setTraitName("More Advanced")
         .setLore(
             "Advanced modifiers +1 for each piece.",
-            "(开发中的特性,暂不翻译)"
+            "(Trait in development)"
         );
 
     public static final MaterialTrait LITE_ADVANCED_ALLOY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("高温")
+        .setTraitName("Heat")
         .setLore(
-            "有几率使周围实体着火"
+            "Chance to set nearby entities on fire"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateCorBronze);
 
     public static final MaterialTrait LITE_MAG_THOR_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("耐热")
+        .setTraitName("Heat Proof")
         .setLore(
-            "你可以在岩浆里游泳",
-            "(免疫火焰与岩浆伤害)"
+            "You can swim in lava",
+            "(Immune to fire and lava damage)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::headMagThor);
 
     public static final MaterialTrait LITE_MAG_THOR_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("吸血鬼")
+        .setTraitName("Vampire")
         .setLore(
-            "造成伤害时有33%的几率恢复1点血量",
-            "-50% 伤害 (日间)",
-            "+50% 伤害 (夜间)"
+            "33% chance to restore 1 health when dealing damage",
+            "-50% damage (daytime)",
+            "+50% damage (nighttime)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headDamsteel);
 
     public static final MaterialTrait LITE_MAG_THOR_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("放射性盔甲板")
+        .setTraitName("Radioactive Plating")
         .setLore(
-            "受到伤害时",
-            "对攻击者施加中毒效果"
+            "When taking damage,",
+            "Poisons the attacker"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateMagThor);
 
     public static final MaterialTrait LITE_MAG_THOR_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("建筑狂怒")
+        .setTraitName("Builder's Rage")
         .setLore(
-            "有20%的几率在受到伤害时",
-            "获得速度效果",
-            "获得急迫效果"
+            "20% chance when taking damage to",
+            "Grants Speed",
+            "Grants Haste"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksMagThor);
 
     public static final MaterialTrait LITE_CARBON_MESH_BINDING = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("敏捷")
+        .setTraitName("Agile")
         .setLore(
-            "获得速度效果",
-            "-33% 承受伤害"
+            "Grants Speed",
+            "-33% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::bindCarbonMesh)
         .addConsumer(TraitEventType.TICK, TickEvents::bindCarbonMesh);
@@ -2354,19 +2354,19 @@ public final class Traits {
     public static final MaterialTrait LITE_CARBON_MESH_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("碳纤维")
+        .setTraitName("Carbon Fiber")
         .setLore(
-            "获得速度效果"
+            "Grants Speed"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonCarbonMesh);
 
     public static final MaterialTrait LITE_SCRAP_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("可怕")
+        .setTraitName("Terrible")
         .setLore(
-            "+300% 耐久消耗",
-            "-100% 工具经验获取"
+            "+300% durability use",
+            "-100% tool experience gain"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::headScrap)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headScrap)
@@ -2375,10 +2375,10 @@ public final class Traits {
     public static final MaterialTrait LITE_SCRAP_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("这是个脑力活")
+        .setTraitName("Brain Work")
         .setLore(
-            "+100% 工具经验获取",
-            "-50% 输出伤害"
+            "+100% tool experience gain",
+            "-50% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headCopper)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headCopper);
@@ -2386,11 +2386,11 @@ public final class Traits {
     public static final MaterialTrait LITE_SCRAP_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("可悲")
+        .setTraitName("Pathetic")
         .setLore(
-            "警告: 不要穿上这件盔甲",
-            "会有坏事发生",
-            "+400% 玩家经验获取"
+            "Warning: do not wear this armor",
+            "Bad things will happen",
+            "+400% player experience gain"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateScrap)
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::plateScrap);
@@ -2398,10 +2398,10 @@ public final class Traits {
     public static final MaterialTrait LITE_SCRAP_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("分崩离析")
+        .setTraitName("Falling Apart")
         .setLore(
-            "+200% 玩家经验获取",
-            "受到伤害时护甲有几率直接掉落"
+            "+200% player experience gain",
+            "The armor may fall off when taking damage"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksScrap)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksScrap);
@@ -2409,41 +2409,41 @@ public final class Traits {
     public static final MaterialTrait LITE_IRIDIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("保护")
+        .setTraitName("Protection")
         .setLore(
-            "使你免于死亡",
-            "(CD: 20分钟)"
+            "Saves you from death",
+            "(Cooldown: 20 minutes)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::headIridium);
 
     public static final MaterialTrait LITE_IRIDIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("别看我")
+        .setTraitName("Don't Look at Me")
         .setLore(
-            "使目标看向你的朝向",
-            "(CD: 20秒)"
+            "Makes the target face the direction you are facing",
+            "(Cooldown: 20 seconds)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodIridium);
 
     public static final MaterialTrait LITE_IRIDIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("不屈")
+        .setTraitName("Unyielding")
         .setLore(
-            "承受伤害的10%会被反弹至攻击者"
+            "10% of damage taken is reflected to the attacker"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateIridium);
 
     public static final MaterialTrait LITE_IRIDIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.LITEXPANSION_NOTE)
-        .setTraitName("非常规力量")
+        .setTraitName("Unconventional Power")
         .setLore(
-            "承受的伤害会被转化为能源",
-            "并存储在盔甲中(伤害不会被抵消)",
-            "右键点击释放存储的能源",
-            "用于给物品栏中所有的物品充电"
+            "Damage taken is converted into energy",
+            "and stored in the armor (the damage is not negated)",
+            "Right click to release the stored energy",
+            "to charge all items in your inventory"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksIridium)
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::linksIridium);
@@ -2455,50 +2455,50 @@ public final class Traits {
     public static final MaterialTrait SFW_SEGGANESSON_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("超载")
+        .setTraitName("Overcharge")
         .setLore(
-            "每次攻击的初始伤害会被存储",
-            "每10次攻击会释放所有已存储的伤害"
+            "The initial damage of every attack is stored",
+            "Every 10 attacks release all the stored damage"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headSegganesson);
 
     public static final MaterialTrait SFW_SEGGANESSON_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("失明速度")
+        .setTraitName("Blind Speed")
         .setLore(
-            "获得速度V效果",
-            "获得失明效果"
+            "Grants Speed V",
+            "Grants Blindness"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodSegganesson);
 
     public static final MaterialTrait SFW_SEGGANESSON_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("引力")
+        .setTraitName("Gravity")
         .setLore(
-            "所有附近的实体",
-            "会被缓慢地拖向你"
+            "All nearby entities",
+            "are slowly pulled towards you"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateSegganesson);
 
     public static final MaterialTrait SFW_SEGGANESSON_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("灵魂虹吸")
+        .setTraitName("Soul Siphon")
         .setLore(
-            "每击杀一个敌对生物可收集1个灵魂",
-            "每100个灵魂 +1% 输出伤害"
+            "Each hostile creature killed gives 1 soul",
+            "+1% damage dealt per 100 souls"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::linksSegganesson);
 
     public static final MaterialTrait SFW_SLIMESTEEL_BINDING = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("弹性 II")
+        .setTraitName("Elastic II")
         .setLore(
-            "-50% 摔落伤害",
-            "获得跳跃提升II效果"
+            "-50% fall damage",
+            "Grants Jump Boost II"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::bindSlimesteel)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::bindSlimesteel);
@@ -2506,42 +2506,42 @@ public final class Traits {
     public static final MaterialTrait SFW_SLIMESTEEL_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("月面弹跳")
+        .setTraitName("Moon Bounce")
         .setLore(
-            "该特性运用于靴子时: ",
-            "免疫摔落伤害"
+            "When this trait is on boots: ",
+            "Immune to fall damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::gambesonSlimeSteel);
 
     public static final MaterialTrait SFW_REINFORCED_SLIMESTEEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("强力粘液")
+        .setTraitName("Strong Slime")
         .setLore(
-            "当物品栏有空间时",
-            "掉落的方块将直接进入物品栏中"
+            "When your inventory has space,",
+            "dropped blocks go straight into your inventory"
         )
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headReinforcedSlimesteel);
 
     public static final MaterialTrait SFW_REINFORCED_SLIMESTEEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("灵活")
+        .setTraitName("Flexible Use")
         .setLore(
-            "仅在工具未损坏时有效",
-            "-50% 承受伤害",
-            "消耗与初始伤害数值相同的耐久"
+            "Only works while the tool is not broken",
+            "-50% damage taken",
+            "Uses durability equal to the initial damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::rodReinforcedSlimesteel);
 
     public static final MaterialTrait SFW_REINFORCED_SLIMESTEEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("刚性与柔性")
+        .setTraitName("Rigid and Flexible")
         .setLore(
-            "获得速度效果",
-            "获得跳跃提升效果",
-            "+10% 承受伤害"
+            "Grants Speed",
+            "Grants Jump Boost",
+            "+10% damage taken"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateReinforcedSlimesteel)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateReinforcedSlimesteel);
@@ -2549,38 +2549,38 @@ public final class Traits {
     public static final MaterialTrait SFW_REINFORCED_SLIMESTEEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("射偏了")
+        .setTraitName("Deflected")
         .setLore(
-            "有10%的几率免疫来自弹射物的伤害"
+            "10% chance to ignore projectile damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksReinforcedSlimesteel);
 
     public static final MaterialTrait SFW_OSMIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("锤子")
+        .setTraitName("Hammer")
         .setLore(
-            "可挖掘 3x3x3 区域"
+            "Mines a 3x3x3 area"
         )
         .addConsumer(TraitEventType.DURABILITY, DurabilityEvents::explosive);
 
     public static final MaterialTrait SFW_OSMIUM_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("重型鞍座")
+        .setTraitName("Heavy Saddle")
         .setLore(
-            "命中的目标会被减速",
-            "并且无法传送"
+            "Targets you hit are slowed",
+            "and cannot teleport"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodOsmium);
 
     public static final MaterialTrait SFW_OSMIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("增重")
+        .setTraitName("Weighted")
         .setLore(
-            "获得减速效果",
-            "受到伤害时,攻击者会被击退"
+            "Grants Slowness",
+            "When taking damage, the attacker is knocked back"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateOsmium)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateOsmium);
@@ -2588,21 +2588,21 @@ public final class Traits {
     public static final MaterialTrait SFW_OSMIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("画笔")
+        .setTraitName("Paintbrush")
         .setLore(
-            "有5%的几率被承受伤害治疗"
+            "5% chance to be healed by damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksOsmium);
 
     public static final MaterialTrait SFW_OSMIUM_SUPERALLOY_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("野蛮人")
+        .setTraitName("Barbarian")
         .setLore(
-            "获得挖掘疲劳效果",
-            "命中的目标会被禁锢",
-            "+100% 输出伤害",
-            "有33的几率额外 +100% 输出伤害"
+            "Grants Mining Fatigue",
+            "Targets you hit are immobilized",
+            "+100% damage dealt",
+            "33% chance for an extra +100% damage dealt"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headOsmiumSuperalloy)
         .addConsumer(TraitEventType.TICK, TickEvents::headOsmiumSuperalloy);
@@ -2610,41 +2610,41 @@ public final class Traits {
     public static final MaterialTrait SFW_OSMIUM_SUPERALLOY_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("击退")
+        .setTraitName("Knockback")
         .setLore(
-            "击退任何命中的生物",
-            "有几率禁锢目标"
+            "Knocks back any creature you hit",
+            "Chance to immobilize the target"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headHard);
 
     public static final MaterialTrait SFW_OSMIUM_SUPERALLOY_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("闪电风暴")
+        .setTraitName("Lightning Storm")
         .setLore(
-            "当装备全套有闪电风暴特性的盔甲时",
-            "有几率在周围召唤闪电风暴"
+            "When wearing a full set of armor with Lightning Storm,",
+            "chance to summon a lightning storm around you"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateOsmiumSuperalloy);
 
     public static final MaterialTrait SFW_OSMIUM_SUPERALLOY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("部分衰变")
+        .setTraitName("Partial Decay")
         .setLore(
-            "有几率随机对周围生物造成伤害",
-            "不会致死"
+            "Chance to randomly damage nearby creatures",
+            "Not lethal"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksOsmiumSuperalloy);
 
     public static final MaterialTrait SFW_UNPATENTABLIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("创新")
+        .setTraitName("Innovation")
         .setLore(
-            "在白天: ",
-            "+100% 工具经验获取",
-            "+100% 玩家经验获取"
+            "During the day: ",
+            "+100% tool experience gain",
+            "+100% player experience gain"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headUnpatentabilum)
         .addConsumer(TraitEventType.BLOCK_BREAK, BlockBreakEvents::headUnpatentabilum);
@@ -2653,30 +2653,30 @@ public final class Traits {
         // Special case in ItemDrop and PlayerDeath
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("无形权利")
+        .setTraitName("Intangible Right")
         .setLore(
-            "工具无法被丢弃",
-            "不会在死亡时掉落"
+            "The tool cannot be dropped",
+            "Not dropped on death"
         );
 
     public static final MaterialTrait SFW_UNPATENTABLIUM_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("强力凝视")
+        .setTraitName("Powerful Gaze")
         .setLore(
-            "你看向的实体会传送到你身边",
-            "不会对玩家、凋灵、末影龙生效"
+            "The entity you look at is teleported to you",
+            "Does not affect players, the Wither or the Ender Dragon"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateUnpatentabilum);
 
     public static final MaterialTrait SFW_UNPATENTABLIUM_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.SLIMEFUN_WARFARE_NOTE)
-        .setTraitName("圆桌骑士")
+        .setTraitName("Knights of the Round Table")
         .setLore(
-            "受到伤害时有几率",
-            "在周围生成圆桌骑士",
-            "(好吧,是铁傀儡)"
+            "Chance when taking damage to",
+            "spawn knights of the round table around you",
+            "(OK, they are iron golems)"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateMetal);
 
@@ -2687,174 +2687,174 @@ public final class Traits {
     public static final MaterialTrait DYN_STAINLESS_STEEL_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("超级不锈钢")
+        .setTraitName("Super Stainless Steel")
         .setLore(
-            "真的，绝对是不锈钢",
-            "可以抵挡更多鲜血",
-            "(更多花里胡哨的炫酷效果)"
+            "It really is stainless steel, for sure",
+            "Can withstand even more blood",
+            "(even more flashy effects)"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headStainlessSteel);
 
     public static final MaterialTrait DYN_STAINLESS_STEEL_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("餐具")
+        .setTraitName("Cutlery")
         .setLore(
-            "攻击动物可直接喂食自己",
-            "真不错..."
+            "Attacking animals feeds you directly",
+            "Nice..."
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::rodStainlessSteel);
 
     public static final MaterialTrait DYN_STAINLESS_STEEL_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("标准")
+        .setTraitName("Standard")
         .setLore(
-            "-5% 承受伤害"
+            "-5% damage taken"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateStainlessSteel);
 
     public static final MaterialTrait DYN_STAINLESS_STEEL_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("水里是安全的")
+        .setTraitName("The water is safe")
         .setLore(
-            "获得水下呼吸效果"
+            "Grants Water Breathing"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksStainlessSteel);
 
     public static final MaterialTrait DYN_VEX_GEM_BINDING = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("土遁")
+        .setTraitName("Earth Escape")
         .setLore(
-            "右键点击随机传送到附近",
-            "(CD: 5分钟)"
+            "Right click to teleport randomly nearby",
+            "(Cooldown: 5 minutes)"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::bindVex);
 
     public static final MaterialTrait DYN_VEX_GEM_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("真让人烦恼")
+        .setTraitName("How Annoying")
         .setLore(
-            "恼鬼宝石不应该这样用!"
+            "Poltergeist Gems should not be used like this!"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonVex);
 
     public static final MaterialTrait DYN_STAR_DUST_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("光煞")
+        .setTraitName("Light Fiend")
         .setLore(
-            "+50% 输出伤害",
-            "攻击可使目标眩晕"
+            "+50% damage dealt",
+            "Attacks can stun the target"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headStarDust);
 
     public static final MaterialTrait DYN_STAR_DUST_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("依凡")
+        .setTraitName("Evan")
         .setLore(
-            "\"不要向流星许愿，否则它就会变成女人\"",
-            "获得发光效果",
-            "周围的村民会不断向你聚集"
+            "\"Don't wish upon a shooting star, or it will turn into a woman\"",
+            "Grants Glowing",
+            "Nearby villagers keep gathering around you"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::rodStarDust);
 
     public static final MaterialTrait DYN_STAR_DUST_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("星光")
+        .setTraitName("Starlight")
         .setLore(
-            "有5%的几率",
-            "在夜间恢复1点血量(半颗心)"
+            "5% chance to",
+            "restore 1 health (half a heart) at night"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateStardust);
 
     public static final MaterialTrait DYN_STAR_DUST_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("魔童")
+        .setTraitName("Magic Child")
         .setLore(
-            "获得1层魔童效果",
-            "当拥有4层及以上的魔童效果时",
-            "击退周围5格内的所有的敌对生物",
-            "(凋灵与末影龙除外)"
+            "Gain 1 stack of the Magic Child effect",
+            "With 4 or more stacks of the Magic Child effect,",
+            "Knocks back all hostile creatures within 5 blocks",
+            "(except the Wither and the Ender Dragon)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::brightBurn);
 
     public static final MaterialTrait DYN_GHOSTLY_ESSENCE_BINDING = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_BINDING)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("幽灵形态")
+        .setTraitName("Ghost Form")
         .setLore(
-            "免疫来自弹射物的伤害"
+            "Immune to projectile damage"
         )
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::bindGhostly);
 
     public static final MaterialTrait DYN_GHOSTLY_ESSENCE_ROD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_ROD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("超立方体 [B]")
+        .setTraitName("Hypercube [B]")
         .setLore(
-            "只有 [A] 与 [B] 同时存在时才会生效",
+            "Only works when both [A] and [B] are present",
             "",
-            ThemeUtils.CLICK_INFO + "Shift + 右键点击" + ThemeUtils.PASSIVE + "存储位置",
-            ThemeUtils.CLICK_INFO + "右键点击" + ThemeUtils.PASSIVE + "传送到存储的位置",
-            "(CD: 10分钟)"
+            ThemeUtils.CLICK_INFO + "Shift + Right Click" + ThemeUtils.PASSIVE + "Store location",
+            ThemeUtils.CLICK_INFO + "Right Click" + ThemeUtils.PASSIVE + "Teleport to the stored location",
+            "(Cooldown: 10 minutes)"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::rodGhostly);
 
     public static final MaterialTrait DYN_GHOSTLY_ESSENCE_GAMBESON = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_GAMBESON)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("攻壳机动队")
+        .setTraitName("Ghost in the Shell")
         .setLore(
-            "消耗耐久来缓慢攻击周围所有生物",
-            "该特性不会致死",
-            "(消耗耐久不受其他特性,模组,附魔的影响)"
+            "Uses durability to slowly attack all nearby creatures",
+            "This trait is not lethal",
+            "(Durability use is not affected by other traits, modifiers or enchantments)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::gambesonGhostly);
 
     public static final MaterialTrait DYN_GHOSTLY_ESSENCE_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("幽灵之影")
+        .setTraitName("Ghost Shadow")
         .setLore(
-            "像幽灵一样盘旋",
-            "(获得飘浮效果)"
+            "Hover like a ghost",
+            "(Grants Levitation)"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::linksGhostly);
 
     public static final MaterialTrait DYN_TESSERACT_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("超立方体 [A]")
+        .setTraitName("Hypercube [A]")
         .setLore(
-            "只有 [A] 与 [B] 同时存在时才会生效",
+            "Only works when both [A] and [B] are present",
             "",
-            ThemeUtils.CLICK_INFO + "Shift + 右键点击" + ThemeUtils.PASSIVE + "存储位置",
-            ThemeUtils.CLICK_INFO + "右键点击" + ThemeUtils.PASSIVE + "传送到存储的位置",
-            "(CD: 10分钟)"
+            ThemeUtils.CLICK_INFO + "Shift + Right Click" + ThemeUtils.PASSIVE + "Store location",
+            ThemeUtils.CLICK_INFO + "Right Click" + ThemeUtils.PASSIVE + "Teleport to the stored location",
+            "(Cooldown: 10 minutes)"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::headTessMat);
 
     public static final MaterialTrait DYN_TESSERACT_PLATES = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("光学能量")
+        .setTraitName("Optical Energy")
         .setLore(
-            "需要全套包含双光学能量特性的盔甲",
-            "(每件盔甲需要有2个光学能量特性)才能生效",
-            "当你处于异次元之家中时，会不断积累光学能量",
-            "当受到伤害时，光学能量会被释放用于抵消伤害",
-            "(伤害为经过增伤/减伤计算后)",
-            "1点光学能量可以抵消1点伤害",
-            "若光学能量不足以抵消全部伤害,则不会抵消任何伤害",
-            "每件盔甲最多可以存储50点光学能量",
-            "全套盔甲最多可以存储200点光学能量"
+            "Requires a full set of armor with two Optical Energy traits each",
+            "(each armor piece needs 2 Optical Energy traits) to take effect",
+            "While you are in a pocket dimension, optical energy builds up",
+            "When taking damage, optical energy is released to negate it",
+            "(damage after increase/reduction)",
+            "1 optical energy negates 1 damage",
+            "If there is not enough optical energy to negate all of the damage, none of it is negated",
+            "Each armor piece stores up to 50 optical energy",
+            "A full set stores up to 200 optical energy"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::hyperbolic)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::hyperbolic);
@@ -2862,17 +2862,17 @@ public final class Traits {
     public static final MaterialTrait DYN_TESSERACT_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.DYNATECH_NOTE)
-        .setTraitName("光学能量")
+        .setTraitName("Optical Energy")
         .setLore(
-            "需要8个光学能量特性才能生效",
-            "(每件盔甲需要有2个光学能量特性)",
-            "当你处于异次元之家中时，会不断积累光学能量",
-            "当受到伤害时，光学能量会被释放用于抵消伤害",
-            "(伤害为经过增伤/减伤计算后)",
-            "1点光学能量可以抵消1点伤害",
-            "若光学能量不足以抵消全部伤害,则不会抵消任何伤害",
-            "每件盔甲最多可以存储50点光学能量",
-            "全套盔甲最多可以存储200点光学能量"
+            "Requires 8 Optical Energy traits to take effect",
+            "(each armor piece needs 2 Optical Energy traits)",
+            "While you are in a pocket dimension, optical energy builds up",
+            "When taking damage, optical energy is released to negate it",
+            "(damage after increase/reduction)",
+            "1 optical energy negates 1 damage",
+            "If there is not enough optical energy to negate all of the damage, none of it is negated",
+            "Each armor piece stores up to 50 optical energy",
+            "A full set stores up to 200 optical energy"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::hyperbolic)
         .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::hyperbolic);
@@ -2884,50 +2884,50 @@ public final class Traits {
     public static final MaterialTrait TNS_DAXI_STRENGTH = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
         .setAddedBy(SupportedPluginsManager.TRANSCENDENCE_NOTE)
-        .setTraitName("超能力")
+        .setTraitName("Superpower")
         .setLore(
-            "有20%的几率释放出超能力核心的力量",
-            "造成100%额外伤害"
+            "20% chance to unleash the power of the superpower cores",
+            "Deals 100% extra damage"
         )
         .addConsumer(TraitEventType.ENTITY_DAMAGED, EntityDamageEvents::headDaxiStrength);
 
     public static final MaterialTrait TNS_DAXI_ABSORPTION = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.TRANSCENDENCE_NOTE)
-        .setTraitName("超能力联合(A)")
+        .setTraitName("Superpower Union (A)")
         .setLore(
-            "当4种超能力(A, F, S, R)联合起来后",
-            "你死亡时可以保留超能力核心的效果"
+            "When the 4 superpowers (A, F, S, R) are united,",
+            "you keep the effect of the superpower cores when you die"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateDaxiAbsorption);
 
     public static final MaterialTrait TNS_DAXI_FORTITUDE = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.TRANSCENDENCE_NOTE)
-        .setTraitName("超能力联合(F)")
+        .setTraitName("Superpower Union (F)")
         .setLore(
-            "当4种超能力(A, F, H, R)联合起来后",
-            "你死亡时可以保留超能力核心的效果"
+            "When the 4 superpowers (A, F, H, R) are united,",
+            "you keep the effect of the superpower cores when you die"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateDaxiFortitude);
 
     public static final MaterialTrait TNS_DAXI_SATURATION = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.TRANSCENDENCE_NOTE)
-        .setTraitName("超能力联合(H)")
+        .setTraitName("Superpower Union (H)")
         .setLore(
-            "当4种超能力(A, F, H, R)联合起来后",
-            "你死亡时可以保留超能力核心的效果"
+            "When the 4 superpowers (A, F, H, R) are united,",
+            "you keep the effect of the superpower cores when you die"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateDaxiSaturation);
 
     public static final MaterialTrait TNS_DAXI_REGENERATION = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_PLATES)
         .setAddedBy(SupportedPluginsManager.TRANSCENDENCE_NOTE)
-        .setTraitName("超能力联合(R)")
+        .setTraitName("Superpower Union (R)")
         .setLore(
-            "当4种超能力(A, F, H, R)联合起来后",
-            "你死亡时可以保留超能力核心的效果"
+            "When the 4 superpowers (A, F, H, R) are united,",
+            "you keep the effect of the superpower cores when you die"
         )
         .addConsumer(TraitEventType.TICK, TickEvents::plateDaxiRegeneration);
 
@@ -2938,16 +2938,16 @@ public final class Traits {
     public static final MaterialTrait NTW_UTLIMANINIUM = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
         .setAddedBy(SupportedPluginsManager.NETWORKS_NOTE)
-        .setTraitName("接入网络")
+        .setTraitName("Network Access")
         .setLore(
-            "你可以通过头盔发射出的信号",
-            "远程接入一个网格",
+            "Through a signal sent from your helmet,",
+            "you can remotely access a grid",
             "",
-            "在空手时:",
-            ThemeUtils.CLICK_INFO + "Shift + 右键点击" + ThemeUtils.PASSIVE + "绑定网格",
-            ThemeUtils.CLICK_INFO + "左键点击" + ThemeUtils.PASSIVE + "打开绑定的网格",
+            "With an empty hand:",
+            ThemeUtils.CLICK_INFO + "Shift + Right Click" + ThemeUtils.PASSIVE + "Bind grid",
+            ThemeUtils.CLICK_INFO + "Left Click" + ThemeUtils.PASSIVE + "Open the bound grid",
             "",
-            ThemeUtils.ITEM_MOLTEN_METAL + "该特性仅用于头盔时有效"
+            ThemeUtils.ITEM_MOLTEN_METAL + "This trait only works on helmets"
         )
         .addConsumer(TraitEventType.INTERACT, InteractionEvents::linksUltimaninium);
 

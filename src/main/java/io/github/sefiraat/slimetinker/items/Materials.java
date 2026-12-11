@@ -29,271 +29,271 @@ public final class Materials {
         "NUGGET_CAST_COPPER",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "铜粒",
-        "由熔融铜制成的粒"
+        "Copper Nugget",
+        "Made from molten Copper"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_TIN = ThemeUtils.themedItemStack(
         "NUGGET_CAST_TIN",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "锡粒",
-        "由熔融锡制成的粒"
+        "Tin Nugget",
+        "Made from molten Tin"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ZINC = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ZINC",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "锌粒",
-        "由熔融锌制成的粒"
+        "Zinc Nugget",
+        "Made from molten Zinc"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ALUMINUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ALUMINUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "铝粒",
-        "由熔融铝制成的粒"
+        "Aluminum Nugget",
+        "Made from molten Aluminum"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MAGNESIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MAGNESIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "镁粒",
-        "由熔融镁制成的粒"
+        "Magnesium Nugget",
+        "Made from molten Magnesium"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_LEAD = ThemeUtils.themedItemStack(
         "NUGGET_CAST_LEAD",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "铅粒",
-        "由熔融铅制成的粒"
+        "Lead Nugget",
+        "Made from molten Lead"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_SILVER = ThemeUtils.themedItemStack(
         "NUGGET_CAST_SILVER",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "银粒",
-        "由熔融银制成的粒"
+        "Silver Nugget",
+        "Made from molten Silver"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_COAL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_COAL",
         Material.POLISHED_BLACKSTONE_BUTTON,
         ThemeItemType.CRAFTING,
-        "煤粒",
-        "由熔融煤制成的粒"
+        "Coal Nugget",
+        "Made from molten Coal"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_STEEL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_STEEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "钢粒",
-        "由熔融钢制成的粒"
+        "Steel Nugget",
+        "Made from molten Steel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DAMASCUS_STEEL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DAMASCUS_STEEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "大马士革钢粒",
-        "由熔融大马士革钢制成的粒"
+        "Damascus Steel Nugget",
+        "Made from molten Damascus Steel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DURALIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DURALIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "硬铝粒",
-        "由熔融硬铝制成的粒"
+        "Duralumin Nugget",
+        "Made from molten Duralumin"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_BRONZE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_BRONZE",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "青铜粒",
-        "由熔融青铜制成的粒"
+        "Bronze Nugget",
+        "Made from molten Bronze"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ALU_BRONZE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ALU_BRONZE",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "铝青铜粒",
-        "由熔融铝青铜制成的粒"
+        "Aluminum Bronze Nugget",
+        "Made from molten Aluminum Bronze"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_HARD_METAL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_HARD_METAL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "硬化金属粒",
-        "由熔融硬化金属制成的粒"
+        "Hardened Metal Nugget",
+        "Made from molten Hardened Metal"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_COR_BRONZE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_COR_BRONZE",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "科林斯青铜粒",
-        "由熔融科林斯青铜制成的粒"
+        "Corinthian Bronze Nugget",
+        "Made from molten Corinthian Bronze"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_SOLDER = ThemeUtils.themedItemStack(
         "NUGGET_CAST_SOLDER",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "焊锡粒",
-        "由熔融焊锡制成的粒"
+        "Solder Nugget",
+        "Made from molten Solder"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_BILLON = ThemeUtils.themedItemStack(
         "NUGGET_CAST_BILLON",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "银铜合金粒",
-        "由熔融银铜合金制成的粒"
+        "Billon Nugget",
+        "Made from molten Billon"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_BRASS = ThemeUtils.themedItemStack(
         "NUGGET_CAST_BRASS",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "黄铜粒",
-        "由熔融黄铜制成的粒"
+        "Brass Nugget",
+        "Made from molten Brass"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ALU_BRASS = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ALU_BRASS",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "铝黄铜粒",
-        "由熔融铝黄铜制成的粒"
+        "Aluminum Brass Nugget",
+        "Made from molten Aluminum Brass"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_NICKEL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_NICKEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "镍粒",
-        "由熔融镍制成的粒"
+        "Nickel Nugget",
+        "Made from molten Nickel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_COBALT = ThemeUtils.themedItemStack(
         "NUGGET_CAST_COBALT",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "钴粒",
-        "由熔融钴制成的粒"
+        "Cobalt Nugget",
+        "Made from molten Cobalt"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_REINFORCED = ThemeUtils.themedItemStack(
         "NUGGET_CAST_REINFORCED",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "强化合金粒",
-        "由熔融强化合金制成的粒"
+        "Reinforced Alloy Nugget",
+        "Made from molten Reinforced Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_FERROSILICON = ThemeUtils.themedItemStack(
         "NUGGET_CAST_FERROSILICON",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "硅铁粒",
-        "由熔融硅铁制成的粒"
+        "Ferrosilicon Nugget",
+        "Made from molten Ferrosilicon"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_REDSTONE_ALLOY = ThemeUtils.themedItemStack(
         "NUGGET_CAST_REDSTONE_ALLOY",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "红石合金粒",
-        "由熔融红石合金制成的粒"
+        "Redstone Alloy Nugget",
+        "Made from molten Redstone Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_BOOMERITE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_BOOMERITE",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "Boomer合金粒",
-        "由熔融Boomer合金制成的粒"
+        "Boomer Alloy Nugget",
+        "Made from molten Boomer Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_SEFIRITE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_SEFIRITE",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "Sefi合金粒",
-        "由熔融Sefi合金制成的粒"
+        "Sefi Alloy Nugget",
+        "Made from molten Sefi Alloy"
     );
     public static final SlimefunItemStack NUGGET_CAST_CRINGLEIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_CRINGLEIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "圣诞合金粒",
-        "由熔融圣诞合金制成的粒"
+        "Christmas Alloy Nugget",
+        "Made from molten Christmas Alloy"
     );
     public static final SlimefunItemStack NUGGET_CAST_FONDNESS = ThemeUtils.themedItemStack(
         "NUGGET_CAST_FONDNESS",
         Material.PINK_DYE,
         ThemeItemType.CRAFTING,
-        "喜爱粒",
-        "带有喜爱意义的粒"
+        "Fondness Nugget",
+        "Carries the meaning of fondness"
     );
     public static final SlimefunItemStack NUGGET_CAST_DEVOTION = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DEVOTION",
         Material.PINK_DYE,
         ThemeItemType.CRAFTING,
-        "深爱粒",
-        "带有深爱意义的梨"
+        "Adoration Nugget",
+        "Carries the meaning of adoration"
     );
     public static final SlimefunItemStack NUGGET_CAST_PASSION = ThemeUtils.themedItemStack(
         "NUGGET_CAST_PASSION",
         Material.PINK_DYE,
         ThemeItemType.CRAFTING,
-        "热情粒",
-        "带有热情意义的粒"
+        "Passion Nugget",
+        "Carries the meaning of passion"
     );
     public static final SlimefunItemStack NUGGET_CAST_LOVE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_LOVE",
         Material.PINK_DYE,
         ThemeItemType.CRAFTING,
-        "爱之粒",
-        "由纯真的爱铸造而成的粒"
+        "Love Nugget",
+        "Forged from pure love"
     );
     public static final SlimefunItemStack NUGGET_CAST_NICE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_NICE",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "Nice粒",
+        "Nice Nugget",
         "Nice~"
     );
     public static final SlimefunItemStack NUGGET_CAST_SMITHIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_SMITHIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "史密斯粒",
-        "一种直接的金属，有多种工业用途。"
+        "Smith Nugget",
+        "A plain metal with many industrial uses."
     );
     public static final SlimefunItemStack NUGGET_CAST_ANNIVERSARIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ANNIVERSARIUM",
         Material.GOLD_NUGGET,
         ThemeItemType.CRAFTING,
-        "周年庆粒",
-        "庆祝粘液科技10周年!"
+        "Anniversary Nugget",
+        "Celebrating 10 years of Slimefun!"
     );
     public static final SlimefunItemStack NUGGET_CAST_REINFORCED_DRACONIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_REINFORCED_DRACONIUM",
         Material.CRIMSON_BUTTON,
         ThemeItemType.CRAFTING,
-        "强化龙粒",
-        "由无尽的愤怒铸造而成的粒"
+        "Reinforced Dragon Nugget",
+        "Forged from infinite rage"
     );
     // endregion
 
@@ -302,80 +302,80 @@ public final class Materials {
         "INGOT_CAST_BOOMERITE",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "Boomer合金锭",
-        "由熔融Boomer合金制成的锭"
+        "Boomer Alloy Ingot",
+        "Made from molten Boomer Alloy"
     );
     public static final SlimefunItemStack INGOT_CAST_SEFIRITE = ThemeUtils.themedItemStack(
         "INGOT_CAST_SEFIRITE",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "Sefi合金锭",
-        "由熔融Sefi合金制成的锭",
-        "不稳定,只能存在一小段时间"
+        "Sefi Alloy Ingot",
+        "Made from molten Sefi Alloy",
+        "Unstable, it only exists for a short time"
     );
     public static final SlimefunItemStack INGOT_CAST_CRINGLEIUM = ThemeUtils.themedItemStack(
         "INGOT_CAST_CRINGLEIUM",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "圣诞合金锭",
-        "由熔融圣诞合金制成的锭",
-        "不稳定,只能存在一小段时间"
+        "Christmas Alloy Ingot",
+        "Made from molten Christmas Alloy",
+        "Unstable, it only exists for a short time"
     );
     public static final SlimefunItemStack INGOT_CAST_FONDNESS = ThemeUtils.themedItemStack(
         "INGOT_CAST_FONDNESS",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "喜爱锭",
-        "带有喜爱意义的锭"
+        "Fondness Ingot",
+        "Carries the meaning of fondness"
     );
     public static final SlimefunItemStack INGOT_CAST_DEVOTION = ThemeUtils.themedItemStack(
         "INGOT_CAST_DEVOTION",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "深爱锭",
-        "带有深爱意义的锭"
+        "Adoration Ingot",
+        "Carries the meaning of adoration"
     );
     public static final SlimefunItemStack INGOT_CAST_PASSION = ThemeUtils.themedItemStack(
         "INGOT_CAST_PASSION",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "热情锭",
-        "带有热情意义的锭"
+        "Passion Ingot",
+        "Carries the meaning of passion"
     );
     public static final SlimefunItemStack INGOT_CAST_LOVE = ThemeUtils.themedItemStack(
         "INGOT_CAST_LOVE",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "爱之锭",
-        "由纯真的爱制成的锭"
+        "Love Ingot",
+        "Made from pure love"
     );
     public static final SlimefunItemStack INGOT_CAST_NICE = ThemeUtils.themedItemStack(
         "INGOT_CAST_NICE",
         Material.GOLD_INGOT,
         ThemeItemType.CRAFTING,
-        "Nice锭",
+        "Nice Ingot",
         "Nice~"
     );
     public static final SlimefunItemStack INGOT_CAST_SMITHIUM = ThemeUtils.themedItemStack(
         "INGOT_CAST_SMITHIUM",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "史密斯锭",
-        "一种直接的金属，有多种工业用途。"
+        "Smith Ingot",
+        "A plain metal with many industrial uses."
     );
     public static final SlimefunItemStack INGOT_CAST_ANNIVERSARIUM = ThemeUtils.themedItemStack(
         "INGOT_CAST_ANNIVERSARIUM",
         Material.GOLD_INGOT,
         ThemeItemType.CRAFTING,
-        "周年庆锭",
-        "庆祝粘液科技10周年!"
+        "Anniversary Ingot",
+        "Celebrating 10 years of Slimefun!"
     );
     public static final SlimefunItemStack INGOT_CAST_REINFORCED_DRACONIUM = ThemeUtils.themedItemStack(
         "INGOT_CAST_REINFORCED_DRACONIUM",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "强化龙锭",
-        "由无尽的愤怒铸造而成的锭"
+        "Reinforced Dragon Ingot",
+        "Forged from infinite rage"
     );
     // endregion
     // region Blocks
@@ -383,219 +383,219 @@ public final class Materials {
         "BLOCK_CAST_COPPER",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "铜块",
-        "由熔融铜制成的块"
+        "Copper Block",
+        "Made from molten Copper"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_TIN = ThemeUtils.themedItemStack(
         "BLOCK_CAST_TIN",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "锡块",
-        "由熔融锡制成的块"
+        "Tin Block",
+        "Made from molten Tin"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ZINC = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ZINC",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "锌块",
-        "由熔融锌制成的块"
+        "Zinc Block",
+        "Made from molten Zinc"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ALUMINUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ALUMINUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "铝块",
-        "由熔融铝制成的块"
+        "Aluminum Block",
+        "Made from molten Aluminum"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MAGNESIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MAGNESIUM",
         Material.PINK_TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "镁块",
-        "由熔融镁制成的块"
+        "Magnesium Block",
+        "Made from molten Magnesium"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_LEAD = ThemeUtils.themedItemStack(
         "BLOCK_CAST_LEAD",
         Material.PURPLE_TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "铅块",
-        "由熔融铅制成的块"
+        "Lead Block",
+        "Made from molten Lead"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_SILVER = ThemeUtils.themedItemStack(
         "BLOCK_CAST_SILVER",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "银块",
-        "由熔融银制成的块"
+        "Silver Block",
+        "Made from molten Silver"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_STEEL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_STEEL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "钢块",
-        "由熔融钢制成的块"
+        "Steel Block",
+        "Made from molten Steel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_DAMASCUS_STEEL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_DAMASCUS_STEEL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "大马士革钢块",
-        "由熔融大马士革钢制成的块"
+        "Damascus Steel Block",
+        "Made from molten Damascus Steel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_DURALIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_DURALIUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "硬铝块",
-        "由熔融硬铝制成的块"
+        "Duralumin Block",
+        "Made from molten Duralumin"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_BRONZE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_BRONZE",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "青铜块",
-        "由熔融青铜制成的块"
+        "Bronze Block",
+        "Made from molten Bronze"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ALU_BRONZE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ALU_BRONZE",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "铝青铜块",
-        "由熔融铝青铜制成的块"
+        "Aluminum Bronze Block",
+        "Made from molten Aluminum Bronze"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_HARD_METAL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_HARD_METAL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "硬化金属块",
-        "由熔融硬化金属制成的块"
+        "Hardened Metal Block",
+        "Made from molten Hardened Metal"
     );
     public static final SlimefunItemStack BLOCK_CAST_COR_BRONZE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_COR_BRONZE",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "科林斯青铜块",
-        "由熔融科林斯青铜制成的块"
+        "Corinthian Bronze Block",
+        "Made from molten Corinthian Bronze"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_SOLDER = ThemeUtils.themedItemStack(
         "BLOCK_CAST_SOLDER",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "焊锡块",
-        "由熔融焊锡制成的块"
+        "Solder Block",
+        "Made from molten Solder"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_BILLON = ThemeUtils.themedItemStack(
         "BLOCK_CAST_BILLON",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "银铜合金块",
-        "由熔融银铜合金制成的块"
+        "Billon Block",
+        "Made from molten Billon"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_BRASS = ThemeUtils.themedItemStack(
         "BLOCK_CAST_BRASS",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "黄铜块",
-        "由熔融黄铜制成的块"
+        "Brass Block",
+        "Made from molten Brass"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ALU_BRASS = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ALU_BRASS",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "铝黄铜块",
-        "由熔融铝黄铜制成的块"
+        "Aluminum Brass Block",
+        "Made from molten Aluminum Brass"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_NICKEL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_NICKEL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "镍块",
-        "由熔融镍制成的块"
+        "Nickel Block",
+        "Made from molten Nickel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_COBALT = ThemeUtils.themedItemStack(
         "BLOCK_CAST_COBALT",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "钴块",
-        "由熔融钴制成的块"
+        "Cobalt Block",
+        "Made from molten Cobalt"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_REINFORCED = ThemeUtils.themedItemStack(
         "BLOCK_CAST_REINFORCED",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "强化合金块",
-        "由熔融强化合金制成的块"
+        "Reinforced Alloy Block",
+        "Made from molten Reinforced Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_FERROSILICON = ThemeUtils.themedItemStack(
         "BLOCK_CAST_FERROSILICON",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "硅铁块",
-        "由熔融硅铁制成的块"
+        "Ferrosilicon Block",
+        "Made from molten Ferrosilicon"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_REDSTONE_ALLOY = ThemeUtils.themedItemStack(
         "BLOCK_CAST_REDSTONE_ALLOY",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "红石合金块",
-        "由熔融红石合金制成的块"
+        "Redstone Alloy Block",
+        "Made from molten Redstone Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_BOOMERITE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_BOOMERITE",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "Boomer合金块",
-        "由熔融Boomer合金制成的块"
+        "Boomer Alloy Block",
+        "Made from molten Boomer Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_SEFIRITE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_SEFIRITE",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "Sefi合金块",
-        "由熔融Sefi合金制成的块"
+        "Sefi Alloy Block",
+        "Made from molten Sefi Alloy"
     );
     public static final SlimefunItemStack BLOCK_CAST_CRINGLEIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_CRINGLEIUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "圣诞合金块",
-        "由熔融圣诞合金制成的块"
+        "Christmas Alloy Block",
+        "Made from molten Christmas Alloy"
     );
     public static final SlimefunItemStack BLOCK_CAST_LOVE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_LOVE",
         Material.PINK_DYE,
         ThemeItemType.CRAFTING,
-        "爱之块",
-        "由纯爱制成的块"
+        "Love Block",
+        "Made from pure love"
     );
     public static final SlimefunItemStack BLOCK_CAST_NICE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_NICE",
         Material.GOLD_BLOCK,
         ThemeItemType.CRAFTING,
-        "Nice块",
+        "Nice Block",
         "Nice~"
     );
 
@@ -603,22 +603,22 @@ public final class Materials {
         "BLOCK_CAST_SMITHIUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "史密斯块",
-        "一种直接的金属，有多种工业用途。"
+        "Smith Block",
+        "A plain metal with many industrial uses."
     );
     public static final SlimefunItemStack BLOCK_CAST_ANNIVERSARIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ANNIVERSARIUM",
         Material.GOLD_BLOCK,
         ThemeItemType.CRAFTING,
-        "周年庆块",
-        "庆祝粘液科技10周年!"
+        "Anniversary Block",
+        "Celebrating 10 years of Slimefun!"
     );
     public static final SlimefunItemStack BLOCK_CAST_REINFORCED_DRACONIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_REINFORCED_DRACONIUM",
         Material.RED_CONCRETE,
         ThemeItemType.CRAFTING,
-        "强化龙块",
-        "由无尽的愤怒铸造而成的块"
+        "Reinforced Dragon Block",
+        "Forged from infinite rage"
     );
     // endregion
 
@@ -627,17 +627,17 @@ public final class Materials {
         "MOD_PLATE",
         Material.OBSIDIAN,
         ThemeItemType.MOD,
-        "强化合金板",
-        ThemeUtils.PASSIVE + "一个模组,可以让工具",
-        ThemeUtils.PASSIVE + "有几率不消耗耐久"
+        "Reinforced Alloy Plate",
+        ThemeUtils.PASSIVE + "A modifier that gives tools",
+        ThemeUtils.PASSIVE + "a chance to not use durability"
     );
 
     public static final SlimefunItemStack GROUT = ThemeUtils.themedItemStack(
         "GROUT",
         Material.GRAVEL,
         ThemeItemType.CRAFTING,
-        "水泥",
-        ThemeUtils.PASSIVE + "可用来烧制成焦黑砖"
+        "Cement",
+        ThemeUtils.PASSIVE + "Can be smelted into Scorched Bricks"
     );
 
 
@@ -645,40 +645,40 @@ public final class Materials {
         "SEARED_BRICK",
         Material.BRICK,
         ThemeItemType.CRAFTING,
-        "焦黑砖",
-        ThemeUtils.PASSIVE + "用于合成匠魂冶炼炉方块"
+        "Scorched Brick",
+        ThemeUtils.PASSIVE + "Used to craft Tinker's Smeltery blocks"
     );
 
     public static final SlimefunItemStack SMELTERY_CONTROLLER = ThemeUtils.themedItemStack(
         "SMELTERY_CONTROLLER",
         Material.CHISELED_POLISHED_BLACKSTONE,
         ThemeItemType.MACHINE,
-        "冶炼炉控制器",
-        ThemeUtils.PASSIVE + "用于建造匠魂冶炼炉"
+        "Smeltery Controller",
+        ThemeUtils.PASSIVE + "Used to build a Tinker's Smeltery"
     );
 
     public static final SlimefunItemStack SEARED_TANK = ThemeUtils.themedItemStack(
         "SEARED_TANK",
         Material.RED_NETHER_BRICK_WALL,
         ThemeItemType.CRAFTING,
-        "焦黑液罐",
-        ThemeUtils.PASSIVE + "用于建造匠魂冶炼炉"
+        "Scorched Tank",
+        ThemeUtils.PASSIVE + "Used to build a Tinker's Smeltery"
     );
 
     public static final SlimefunItemStack SPOUT = ThemeUtils.themedItemStack(
         "SPOUT",
         Material.POLISHED_BLACKSTONE_BRICK_WALL,
         ThemeItemType.CRAFTING,
-        "焦黑浇铸口",
-        ThemeUtils.PASSIVE + "用于建造匠魂冶炼炉"
+        "Scorched Casting Channel",
+        ThemeUtils.PASSIVE + "Used to build a Tinker's Smeltery"
     );
 
     public static final SlimefunItemStack SEARED_BRICK_BLOCK = ThemeUtils.themedItemStack(
         "SEARED_BRICK_BLOCK",
         Material.POLISHED_BLACKSTONE_BRICKS,
         ThemeItemType.CRAFTING,
-        "焦黑石砖",
-        ThemeUtils.PASSIVE + "用于建造匠魂冶炼炉"
+        "Scorched Stone Bricks",
+        ThemeUtils.PASSIVE + "Used to build a Tinker's Smeltery"
     );
     // endregion
 
@@ -691,48 +691,48 @@ public final class Materials {
         "NUGGET_CAST_INFINITY",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "无尽粒",
-        "由熔融无尽制成的粒"
+        "Infinity Nugget",
+        "Made from molten Infinity"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MAGSTEEL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MAGSTEEL",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "磁钢粒",
-        "由熔融磁钢制成的粒"
+        "Magnet Steel Nugget",
+        "Made from molten Magnet Steel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_TITANIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_TITANIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "钛粒",
-        "由熔融钛制成的粒"
+        "Titanium Nugget",
+        "Made from molten Titanium"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MYTHRIL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MYTHRIL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "秘银粒",
-        "由熔融秘银制成的粒"
+        "Mithril Nugget",
+        "Made from molten Mithril"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ADAMANTITE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ADAMANTITE",
         Material.ACACIA_BUTTON,
         ThemeItemType.CRAFTING,
-        "精金粒",
-        "由熔融精金制成的粒"
+        "Adamantite Nugget",
+        "Made from molten Adamantite"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MAGNONIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MAGNONIUM",
         Material.CRIMSON_BUTTON,
         ThemeItemType.CRAFTING,
-        "镁合金粒",
-        "由熔融镁合金制成的粒"
+        "Magnesium Alloy Nugget",
+        "Made from molten Magnesium Alloy"
     );
 
     // endregion
@@ -742,56 +742,56 @@ public final class Materials {
         "BLOCK_CAST_VOID",
         Material.NETHERITE_BLOCK,
         ThemeItemType.CRAFTING,
-        "虚空块",
-        "由熔融虚空(?)制成的块"
+        "Void Block",
+        "Made from molten Void (?)"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_INFINITY = ThemeUtils.themedItemStack(
         "BLOCK_CAST_INFINITY",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "无尽块",
-        "由熔融无尽制成的块"
+        "Infinity Block",
+        "Made from molten Infinity"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MAGSTEEL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MAGSTEEL",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "磁钢块",
-        "由熔融磁钢制成的块"
+        "Magnet Steel Block",
+        "Made from molten Magnet Steel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_TITANIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_TITANIUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "钛块",
-        "由熔融钛制成的块"
+        "Titanium Block",
+        "Made from molten Titanium"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MYTHRIL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MYTHRIL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "秘银块",
-        "由熔融制成的块"
+        "Mithril Block",
+        "Made from molten Mithril"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ADAMANTITE = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ADAMANTITE",
         Material.TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "精金块",
-        "由熔融精金制成的块"
+        "Adamantite Block",
+        "Made from molten Adamantite"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MAGNONIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MAGNONIUM",
         Material.PURPLE_TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "镁合金块",
-        "由熔融镁合金制成的块"
+        "Magnesium Alloy Block",
+        "Made from molten Magnesium Alloy"
     );
 
     // endregion
@@ -805,40 +805,40 @@ public final class Materials {
         "NUGGET_CAST_SLIMESTEEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "软钢粒",
-        "由熔融软钢制成的粒"
+        "Mild Steel Nugget",
+        "Made from molten Mild Steel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_REINFORCED_SLIMESTEEL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_REINFORCED_SLIMESTEEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "强化软钢粒",
-        "由熔融强化软钢制成的粒"
+        "Reinforced Mild Steel Nugget",
+        "Made from molten Reinforced Mild Steel"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_OSMIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_OSMIUM",
         Material.WARPED_BUTTON,
         ThemeItemType.CRAFTING,
-        "锇粒",
-        "由熔融锇制成的粒"
+        "Osmium Nugget",
+        "Made from molten Osmium"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_OSMIUM_SUPER_ALLOY = ThemeUtils.themedItemStack(
         "NUGGET_CAST_OSMIUM_SUPER_ALLOY",
         Material.WARPED_BUTTON,
         ThemeItemType.CRAFTING,
-        "锇高温合金粒",
-        "由熔融锇高温合金制成的粒"
+        "Osmium Superalloy Nugget",
+        "Made from molten Osmium Superalloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_UNPATENTABILUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_UNPATENTABILUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "非专利品粒",
-        "由熔融非专利品制成的粒"
+        "Generic Nugget",
+        "Made from molten Generic"
     );
 
     // endregion
@@ -848,40 +848,40 @@ public final class Materials {
         "BLOCK_CAST_SLIMESTEEL",
         Material.SLIME_BLOCK,
         ThemeItemType.CRAFTING,
-        "软钢块",
-        "由熔融软钢制成的块"
+        "Mild Steel Block",
+        "Made from molten Mild Steel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_REINFORCED_SLIMESTEEL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_REINFORCED_SLIMESTEEL",
         Material.SLIME_BLOCK,
         ThemeItemType.CRAFTING,
-        "强化软钢块",
-        "由熔融强化软钢制成的块"
+        "Reinforced Mild Steel Block",
+        "Made from molten Reinforced Mild Steel"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_OSMIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_OSMIUM",
         Material.LIGHT_BLUE_TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "锇块",
-        "由熔融锇制成的块"
+        "Osmium Block",
+        "Made from molten Osmium"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_OSMIUM_SUPER_ALLOY = ThemeUtils.themedItemStack(
         "BLOCK_CAST_OSMIUM_SUPER_ALLOY",
         Material.BLUE_TERRACOTTA,
         ThemeItemType.CRAFTING,
-        "锇高温合金块",
-        "由熔融锇高温合金制成的块"
+        "Osmium Superalloy Block",
+        "Made from molten Osmium Superalloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_UNPATENTABILUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_UNPATENTABILUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "非专利品块",
-        "由熔融非专利品制成的块"
+        "Generic Block",
+        "Made from molten Generic"
     );
 
     // endregion
@@ -895,8 +895,8 @@ public final class Materials {
         "NUGGET_CAST_STAINLESSSTEEL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "不锈钢粒",
-        "由熔融不锈钢制成的粒"
+        "Stainless Steel Nugget",
+        "Made from molten Stainless Steel"
     );
 
     // endregion
@@ -906,8 +906,8 @@ public final class Materials {
         "BLOCK_CAST_STAINLESSSTEEL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "不锈钢块",
-        "由熔融不锈钢制成的块"
+        "Stainless Steel Block",
+        "Made from molten Stainless Steel"
     );
 
     // endregion
@@ -920,48 +920,48 @@ public final class Materials {
         "NUGGET_CAST_REFINED_IRON",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "精炼铁粒",
-        "由熔融精炼铁制成的粒"
+        "Refined Iron Nugget",
+        "Made from molten Refined Iron"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MIXED_METAL = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MIXED_METAL",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "合金粒",
-        "由熔融合金制成的粒"
+        "Alloy Nugget",
+        "Made from molten Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_ADVANCED_ALLOY = ThemeUtils.themedItemStack(
         "NUGGET_CAST_ADVANCED_ALLOY",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "高级合金粒",
-        "由熔融高级合金制成的粒"
+        "Advanced Alloy Nugget",
+        "Made from molten Advanced Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_MAG_THOR = ThemeUtils.themedItemStack(
         "NUGGET_CAST_MAG_THOR",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "镁钍合金粒",
-        "由熔融镁钍合金制成的粒"
+        "Magnesium-Thorium Alloy Nugget",
+        "Made from molten Magnesium-Thorium Alloy"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_SCRAP = ThemeUtils.themedItemStack(
         "NUGGET_CAST_SCRAP",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "废料粒",
-        "由熔融废料制成的粒"
+        "Scrap Nugget",
+        "Made from molten Scrap"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_IRIDIUM = ThemeUtils.themedItemStack(
         "NUGGET_CAST_IRIDIUM",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "铱粒",
-        "由熔融铱制成的粒"
+        "Iridium Nugget",
+        "Made from molten Iridium"
     );
 
     // endregion
@@ -971,48 +971,48 @@ public final class Materials {
         "BLOCK_CAST_REFINED_IRON",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "精炼铁块",
-        "由熔融精炼铁制成的块"
+        "Refined Iron Block",
+        "Made from molten Refined Iron"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MIXED_METAL = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MIXED_METAL",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "合金块",
-        "由熔融合金制成的块"
+        "Alloy Block",
+        "Made from molten Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_ADVANCED_ALLOY = ThemeUtils.themedItemStack(
         "BLOCK_CAST_ADVANCED_ALLOY",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "高级合金块",
-        "由熔融高级合金制成的块"
+        "Advanced Alloy Block",
+        "Made from molten Advanced Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_MAG_THOR = ThemeUtils.themedItemStack(
         "BLOCK_CAST_MAG_THOR",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "镁钍合金块",
-        "由熔融镁钍合金制成的块"
+        "Magnesium-Thorium Alloy Block",
+        "Made from molten Magnesium-Thorium Alloy"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_SCRAP = ThemeUtils.themedItemStack(
         "BLOCK_CAST_SCRAP",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "废料块",
-        "由熔融废料制成的块"
+        "Scrap Block",
+        "Made from molten Scrap"
     );
 
     public static final SlimefunItemStack BLOCK_CAST_IRIDIUM = ThemeUtils.themedItemStack(
         "BLOCK_CAST_IRIDIUM",
         Material.IRON_BLOCK,
         ThemeItemType.CRAFTING,
-        "铱块",
-        "由熔融铱制成的块"
+        "Iridium Block",
+        "Made from molten Iridium"
     );
 
     // endregion
@@ -1026,40 +1026,40 @@ public final class Materials {
         "NUGGET_CAST_DAXI_STRENGTH",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "超能力核心(S)粒",
-        "由熔融超能力核心(S)制成的粒"
+        "Superpower Core (S) Nugget",
+        "Made from molten Superpower Core (S)"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DAXI_ABSORPTION = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DAXI_ABSORPTION",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "超能力核心(A)粒",
-        "由熔融超能力核心(A)制成的粒"
+        "Superpower Core (A) Nugget",
+        "Made from molten Superpower Core (A)"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DAXI_FORTITUDE = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DAXI_FORTITUDE",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "超能力核心(F)粒",
-        "由熔融超能力核心(F)制成的粒"
+        "Superpower Core (F) Nugget",
+        "Made from molten Superpower Core (F)"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DAXI_SATURATION = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DAXI_SATURATION",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "超能力核心(H)粒",
-        "由熔融超能力核心(H)制成的粒"
+        "Superpower Core (H) Nugget",
+        "Made from molten Superpower Core (H)"
     );
 
     public static final SlimefunItemStack NUGGET_CAST_DAXI_REGENERATION = ThemeUtils.themedItemStack(
         "NUGGET_CAST_DAXI_REGENERATION",
         Material.IRON_NUGGET,
         ThemeItemType.CRAFTING,
-        "超能力核心(R)粒",
-        "由熔融超能力核心(R)制成的粒"
+        "Superpower Core (R) Nugget",
+        "Made from molten Superpower Core (R)"
     );
 
     // endregion
@@ -1070,40 +1070,40 @@ public final class Materials {
         "INGOT_CAST_DAXI_STRENGTH",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "超能力核心(S)锭",
-        "由熔融超能力核心(S)制成的锭"
+        "Superpower Core (S) Ingot",
+        "Made from molten Superpower Core (S)"
     );
 
     public static final SlimefunItemStack INGOT_CAST_DAXI_ABSORPTION = ThemeUtils.themedItemStack(
         "INGOT_CAST_DAXI_ABSORPTION",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "超能力核心(A)锭",
-        "由熔融超能力核心(A)制成的锭"
+        "Superpower Core (A) Ingot",
+        "Made from molten Superpower Core (A)"
     );
 
     public static final SlimefunItemStack INGOT_CAST_DAXI_FORTITUDE = ThemeUtils.themedItemStack(
         "INGOT_CAST_DAXI_FORTITUDE",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "超能力核心(F)锭",
-        "由熔融超能力核心(F)制成的锭"
+        "Superpower Core (F) Ingot",
+        "Made from molten Superpower Core (F)"
     );
 
     public static final SlimefunItemStack INGOT_CAST_DAXI_SATURATION = ThemeUtils.themedItemStack(
         "INGOT_CAST_DAXI_SATURATION",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "超能力核心(H)锭",
-        "由熔融超能力核心(H)制成的锭"
+        "Superpower Core (H) Ingot",
+        "Made from molten Superpower Core (H)"
     );
 
     public static final SlimefunItemStack INGOT_CAST_DAXI_REGENERATION = ThemeUtils.themedItemStack(
         "INGOT_CAST_DAXI_REGENERATION",
         Material.IRON_INGOT,
         ThemeItemType.CRAFTING,
-        "超能力核心(R)锭",
-        "由熔融超能力核心(R)制成的锭"
+        "Superpower Core (R) Ingot",
+        "Made from molten Superpower Core (R)"
     );
 
     // endregion

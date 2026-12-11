@@ -40,12 +40,12 @@ public class RepairkitTemplate extends UnplaceableBlock {
     public List<String> getLore(String material, ChatColor color) {
         List<String> list = new ArrayList<>();
         list.add("");
-        list.add(ThemeUtils.PASSIVE + "一套修复工具");
-        list.add(ThemeUtils.PASSIVE + "可以在匠魂修复台中");
-        list.add(ThemeUtils.PASSIVE + "修复损坏的匠魂装备");
-        list.add(ThemeUtils.PASSIVE + "材质与工具头/盔甲板对应");
+        list.add(ThemeUtils.PASSIVE + "A repair kit");
+        list.add(ThemeUtils.PASSIVE + "Can be used in the Tinker's Repair Bench");
+        list.add(ThemeUtils.PASSIVE + "to repair damaged Tinker's gear");
+        list.add(ThemeUtils.PASSIVE + "The material must match the tool head/armor plate");
         list.add("");
-        list.add(ThemeUtils.CLICK_INFO + "材质: " + color + ThemeUtils.toTitleCase(material));
+        list.add(ThemeUtils.CLICK_INFO + "Material: " + color + ThemeUtils.toTitleCase(material));
         return list;
     }
 
