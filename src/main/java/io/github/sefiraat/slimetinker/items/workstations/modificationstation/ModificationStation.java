@@ -68,7 +68,9 @@ public class ModificationStation extends MenuBlock {
             return;
         }
 
-        ItemMeta im = item.getItemMeta();
+        // Work on a copy so the input item is untouched if the result does not fit the output slot
+        ItemStack newTool = item.clone();
+        ItemMeta im = newTool.getItemMeta();
         assert im != null;
         PersistentDataContainer c = im.getPersistentDataContainer();
 
@@ -107,8 +109,7 @@ public class ModificationStation extends MenuBlock {
         modMap.put(StackUtils.getIdOrType(modItem), currentAmount);
         Modifications.setModificationMapTool(c, modMap);
 
-        item.setItemMeta(im);
-        ItemStack newTool = item.clone();
+        newTool.setItemMeta(im);
 
         if (!blockMenu.fits(newTool, OUTPUT_SLOT)) {
             player.sendMessage(ThemeUtils.WARNING + "The output slot is full");
@@ -128,7 +129,9 @@ public class ModificationStation extends MenuBlock {
             return;
         }
 
-        ItemMeta im = item.getItemMeta();
+        // Work on a copy so the input item is untouched if the result does not fit the output slot
+        ItemStack newArmour = item.clone();
+        ItemMeta im = newArmour.getItemMeta();
         assert im != null;
         PersistentDataContainer c = im.getPersistentDataContainer();
 
@@ -167,8 +170,7 @@ public class ModificationStation extends MenuBlock {
         modMap.put(StackUtils.getIdOrType(modItem), currentAmount);
         Modifications.setModificationMapArmour(c, modMap);
 
-        item.setItemMeta(im);
-        ItemStack newArmour = item.clone();
+        newArmour.setItemMeta(im);
 
         if (!blockMenu.fits(newArmour, OUTPUT_SLOT)) {
             player.sendMessage(ThemeUtils.WARNING + "The output slot is full");
