@@ -161,7 +161,12 @@ public class ArmourTable extends MenuBlock {
             return;
         }
 
-        blockMenu.pushItem(getTool(plates, gambeson, links).clone(), OUTPUT_SLOT);
+        ItemStack result = getTool(plates, gambeson, links).clone();
+        if (!blockMenu.fits(result, OUTPUT_SLOT)) {
+            player.sendMessage(ThemeUtils.WARNING + "The output slot is full");
+            return;
+        }
+        blockMenu.pushItem(result, OUTPUT_SLOT);
         blockMenu.getItemInSlot(INPUT_PLATES).setAmount(blockMenu.getItemInSlot(INPUT_PLATES).getAmount() - 1);
         blockMenu.getItemInSlot(INPUT_GAMBESON).setAmount(blockMenu.getItemInSlot(INPUT_GAMBESON).getAmount() - 1);
         blockMenu.getItemInSlot(INPUT_MAIL_LINK).setAmount(blockMenu.getItemInSlot(INPUT_MAIL_LINK).getAmount() - 1);
