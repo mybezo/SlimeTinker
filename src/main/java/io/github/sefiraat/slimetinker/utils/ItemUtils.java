@@ -15,6 +15,7 @@ import io.github.thebusybiscuit.slimefun4.libraries.dough.items.CustomItemStack;
 import net.guizhanss.minecraft.slimetinker.utils.LangUtils;
 import net.md_5.bungee.api.ChatColor;
 import org.bukkit.Material;
+import org.bukkit.Registry;
 import org.bukkit.NamespacedKey;
 import org.bukkit.enchantments.Enchantment;
 import org.bukkit.inventory.ItemStack;
@@ -682,7 +683,8 @@ public final class ItemUtils {
     }
 
     public static void incrementRandomEnchant(ItemStack i, ItemMeta im) {
-        Enchantment randEnchant = Enchantment.values()[(GeneralUtils.roll(Enchantment.values().length, false))];
+        List<Enchantment> enchantments = Registry.ENCHANTMENT.stream().toList();
+        Enchantment randEnchant = enchantments.get(java.util.concurrent.ThreadLocalRandom.current().nextInt(enchantments.size()));
         if (im.hasEnchant(randEnchant)) {
             im.addEnchant(randEnchant, i.getEnchantmentLevel(randEnchant) + 1, true);
         } else {
