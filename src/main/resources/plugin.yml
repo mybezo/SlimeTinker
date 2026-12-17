@@ -10,6 +10,7 @@ depend:
 softdepend:
   - GuizhanLibPlugin
   - InfinityExpansion
+  - InfinityExpansion2
   - SlimefunWarfare
   - DynaTech
   - LiteXpansion

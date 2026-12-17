@@ -31,7 +31,8 @@ public final class SupportedPluginsManager {
 
     static {
         PluginManager pluginManager = SlimeTinker.getInstance().getServer().getPluginManager();
-        INFINITY_EXPANSION = pluginManager.isPluginEnabled("InfinityExpansion");
+        INFINITY_EXPANSION = pluginManager.isPluginEnabled("InfinityExpansion")
+            || pluginManager.isPluginEnabled("InfinityExpansion2");
         SLIMEFUN_WARFARE = pluginManager.isPluginEnabled("SlimefunWarfare");
         DYNATECH = pluginManager.isPluginEnabled("DynaTech");
         LITEXPANSION = pluginManager.isPluginEnabled("LiteXpansion");
