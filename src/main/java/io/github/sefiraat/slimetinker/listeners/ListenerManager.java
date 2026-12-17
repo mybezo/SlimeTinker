@@ -27,7 +27,6 @@ public class ListenerManager {
         manager.registerEvents(dropItemListener, plugin);
         manager.registerEvents(generalEntityEventListener, plugin);
         manager.registerEvents(playerInteractListener, plugin);
-        manager.registerEvents(new LegacyItemCleanupListener(), plugin);
     }
 
     public DurabilityListener getDurabilityListener() {
