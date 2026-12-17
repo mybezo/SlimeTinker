@@ -2122,10 +2122,8 @@ public final class Traits {
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
         .setTraitName("Infinity Defense")
         .setLore(
-            "When wearing a full set of armor with Infinity Defense,",
-            "all damage taken is reduced to 1"
-        )
-        .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::linksSingInfinity);
+            "Disabled (made the wearer invulnerable)"
+        );
 
     public static final MaterialTrait INFINITY_REINFORCED_DRACONIUM_HEAD = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_HEAD)
