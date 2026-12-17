@@ -673,7 +673,7 @@ public final class TickEvents {
             for (Mob m : mobs) {
                 if (m.getHealth() >= 2) {
                     m.damage(1);
-                    m.getWorld().spawnParticle(Particle.FLASH, m.getLocation(), 1, 0.5, 0.5, 0.5);
+                    m.getWorld().spawnParticle(Particle.FLASH, m.getLocation(), 1, 0.5, 0.5, 0.5, 0, Color.WHITE);
                     ItemUtils.damageTinkersItem(i, 1);
                 }
             }
