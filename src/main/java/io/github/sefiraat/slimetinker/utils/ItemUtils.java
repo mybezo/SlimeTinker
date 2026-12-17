@@ -142,6 +142,50 @@ public final class ItemUtils {
         return im == null ? null : PersistentDataAPI.getString(im, Keys.PART_TYPE);
     }
 
+    /** Traits that were disabled; their lines are no longer shown in item lore. */
+    private static final java.util.Set<String> HIDDEN_TRAITS = java.util.Set.of("Infinite Power", "Infinity Defense");
+
+    /** Highest enchantment level allowed on Tinker's items. */
+    public static final int MAX_ENCHANT_LEVEL = 50;
+
+    private static void addTraitLine(List<String> lore, String material, String traitName) {
+        if (!HIDDEN_TRAITS.contains(traitName)) {
+            lore.add(formatPropertyName(material, traitName));
+        }
+    }
+
+    /**
+     * Cleans up Tinker's items made before traits were disabled: strips lines of disabled traits
+     * from the lore and lowers enchantments above {@link #MAX_ENCHANT_LEVEL}.
+     *
+     * @return true if the item was changed
+     */
+    public static boolean cleanupLegacyItem(@Nullable ItemStack itemStack) {
+        if (!isTinkers(itemStack)) {
+            return false;
+        }
+        boolean changed = false;
+        for (Map.Entry<Enchantment, Integer> entry : new ArrayList<>(itemStack.getEnchantments().entrySet())) {
+            if (entry.getValue() > MAX_ENCHANT_LEVEL) {
+                itemStack.addUnsafeEnchantment(entry.getKey(), MAX_ENCHANT_LEVEL);
+                changed = true;
+            }
+        }
+        ItemMeta im = itemStack.getItemMeta();
+        List<String> lore = im == null ? null : im.getLore();
+        if (lore != null) {
+            for (String line : lore) {
+                String plain = org.bukkit.ChatColor.stripColor(line);
+                if (plain != null && HIDDEN_TRAITS.contains(plain.trim())) {
+                    rebuildTinkerLore(itemStack);
+                    changed = true;
+                    break;
+                }
+            }
+        }
+        return changed;
+    }
+
     public static void rebuildTinkerLore(@Nonnull ItemStack itemStack) {
         if (isTool(itemStack)) {
             rebuildToolLore(itemStack);
@@ -168,9 +212,9 @@ public final class ItemUtils {
         lore.add(ThemeUtils.getLine());
 
         // Material properties
-        lore.add(formatPropertyName(matHead, TinkerMaterialManager.getTraitName(matHead, TraitPartType.HEAD)));
-        lore.add(formatPropertyName(matBind, TinkerMaterialManager.getTraitName(matBind, TraitPartType.BINDER)));
-        lore.add(formatPropertyName(matRod, TinkerMaterialManager.getTraitName(matRod, TraitPartType.ROD)));
+        addTraitLine(lore, matHead, TinkerMaterialManager.getTraitName(matHead, TraitPartType.HEAD));
+        addTraitLine(lore, matBind, TinkerMaterialManager.getTraitName(matBind, TraitPartType.BINDER));
+        addTraitLine(lore, matRod, TinkerMaterialManager.getTraitName(matRod, TraitPartType.ROD));
         lore.add(ThemeUtils.getLine());
 
         // Exp / Leveling / Mod Slot information
@@ -218,9 +262,9 @@ public final class ItemUtils {
         lore.add(ThemeUtils.getLine());
 
         // Material properties
-        lore.add(formatPropertyName(matPlate, TinkerMaterialManager.getTraitName(matPlate, TraitPartType.PLATES)));
-        lore.add(formatPropertyName(matGambeson, TinkerMaterialManager.getTraitName(matGambeson, TraitPartType.GAMBESON)));
-        lore.add(formatPropertyName(matLinks, TinkerMaterialManager.getTraitName(matLinks, TraitPartType.LINKS)));
+        addTraitLine(lore, matPlate, TinkerMaterialManager.getTraitName(matPlate, TraitPartType.PLATES));
+        addTraitLine(lore, matGambeson, TinkerMaterialManager.getTraitName(matGambeson, TraitPartType.GAMBESON));
+        addTraitLine(lore, matLinks, TinkerMaterialManager.getTraitName(matLinks, TraitPartType.LINKS));
         lore.add(ThemeUtils.getLine());
 
         // Exp / Leveling / Mod Slot information
@@ -686,7 +730,10 @@ public final class ItemUtils {
         List<Enchantment> enchantments = Registry.ENCHANTMENT.stream().toList();
         Enchantment randEnchant = enchantments.get(java.util.concurrent.ThreadLocalRandom.current().nextInt(enchantments.size()));
         if (im.hasEnchant(randEnchant)) {
-            im.addEnchant(randEnchant, i.getEnchantmentLevel(randEnchant) + 1, true);
+            if (im.getEnchantLevel(randEnchant) >= MAX_ENCHANT_LEVEL) {
+                return;
+            }
+            im.addEnchant(randEnchant, im.getEnchantLevel(randEnchant) + 1, true);
         } else {
             im.addEnchant(randEnchant, 1, true);
         }
