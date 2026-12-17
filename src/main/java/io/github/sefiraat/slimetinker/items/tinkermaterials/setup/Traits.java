@@ -2114,11 +2114,8 @@ public final class Traits {
         .setAddedBy(SupportedPluginsManager.INFINITY_EXPANSION_NOTE)
         .setTraitName("Infinite Power")
         .setLore(
-            "For every 2000 damage taken (before reduction)",
-            "gain a new random enchantment",
-            "No level cap"
-        )
-        .addConsumer(TraitEventType.PLAYER_DAMAGED, PlayerDamagedEvents::plateSingInfinity);
+            "Disabled (random enchantments with no level cap)"
+        );
 
     public static final MaterialTrait INFINITY_INFINITY_SINGULARITY_LINKS = new MaterialTrait()
         .setPartType(MaterialTrait.PROP_LINKS)
